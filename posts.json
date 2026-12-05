@@ -1,0 +1,18 @@
+{
+ "posts": [
+  {
+   "id": "water-use",
+   "title": "إزاي تقلل مياه البيت؟ الأرقام اللي بتقولك تبدأ منين",
+   "link": "https://msalah3003-blip.github.io/sharh-bebasata/water-use.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T05:49:00+02:00"
+  },
+  {
+   "id": "eye-strain",
+   "title": "ليه عينك بتتعب من الشاشة؟ الرقم اللي بيفرق وسبع خطوات",
+   "link": "https://msalah3003-blip.github.io/sharh-bebasata/eye-strain.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T05:33:00+02:00"
+  }
+ ]
+}
