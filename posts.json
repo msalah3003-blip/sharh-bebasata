@@ -1,6 +1,13 @@
 {
  "posts": [
   {
+   "id": "heat-index",
+   "title": "مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121",
+   "link": "https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T09:25:00+02:00"
+  },
+  {
    "id": "serving-size",
    "title": "حجم الحصة على ملصق الأكل مش توصية بعدد معين",
    "link": "https://msalah3003-blip.github.io/sharh-bebasata/serving-size.html",
