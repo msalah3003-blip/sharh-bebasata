@@ -1,6 +1,13 @@
 {
  "posts": [
   {
+   "id": "serving-size",
+   "title": "حجم الحصة على ملصق الأكل مش توصية بعدد معين",
+   "link": "https://msalah3003-blip.github.io/sharh-bebasata/serving-size.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T08:00:00+02:00"
+  },
+  {
    "id": "caffeine-400",
    "title": "الكافيين: 400 ملغ في اليوم يعني كام كوباية؟",
    "link": "https://msalah3003-blip.github.io/sharh-bebasata/caffeine-400.html",
