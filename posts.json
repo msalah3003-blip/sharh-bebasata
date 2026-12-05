@@ -1,6 +1,13 @@
 {
  "posts": [
   {
+   "id": "uv-index",
+   "title": "مؤشر الأشعة فوق البنفسجية: من 3 لـ7 محتاج حماية، ومن 8 وفوق حماية إضافية",
+   "link": "https://msalah3003-blip.github.io/sharh-bebasata/uv-index.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T10:56:00+02:00"
+  },
+  {
    "id": "heat-index",
    "title": "مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121",
    "link": "https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html",
