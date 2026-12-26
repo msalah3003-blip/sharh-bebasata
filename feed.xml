@@ -1,29 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-  <title>sharh-bebasata</title>
+  <title>شروحات ببساطة</title>
   <link>https://msalah3003-blip.github.io/sharh-bebasata/</link>
-  <description>مقالات sharh-bebasata: كل رقم بمصدره.</description>
+  <description>شرح واحد لكل صفحة، بمصدره وتاريخه.</description>
   <language>ar</language>
-  <lastBuildDate>Sat, 26 Dec 2026 08:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 16:15:30 +0000</lastBuildDate>
   <item>
-    <title>lightning-body.html</title>
+    <title>150 دقيقة في الأسبوع: الرقم اللي منظمة الصحة العالمية بتحسبه، وإزاي يتقسم</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/activity-150.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/activity-150.html</guid>
+    <description>الرقم ده بيوقف ناس كتير عند أول سطر: 150 دقيقة في الأسبوع. بس لما تقسمه على خمس أيام، بيطلع نص ساعة في اليوم. الحكاية مش إنك تلاقي ساعة كل يوم، الحكاية…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>الكافيين: 400 ملغ في اليوم يعني كام كوباية؟</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/caffeine-400.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/caffeine-400.html</guid>
+    <description>رقم واحد بيحكم حكاية الكافيين كلها: 400 ملغ في اليوم للبالغين. إدارة الغذاء والدواء بتقول إن الرقم ده مش مرتبط بأعراض سلبية عند معظم الناس.</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>ليه عينك بتتعب من الشاشة؟ الرقم اللي بيفرق وسبع خطوات</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/eye-strain.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/eye-strain.html</guid>
+    <description>فيه حكاية بنسمعها كتير: إن الشاشة بتضر العين ضرر دايم. الأكاديمية الأمريكية لطب العيون بتقول إن الحكاية دي مش صحيحة، وزيها زي الكلام القديم عن التليفزيون…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>تاريخ العلبة مش تاريخ انتهاء: إزاي تقرا التواريخ على الأكل صح</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/food-dating.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/food-dating.html</guid>
+    <description>التاريخ اللي على العلبة بيقولك حاجة واحدة في الغالب: إمتى الأكل بيبقى في أحسن حالته. مش بيقولك إمتى يبقى خطر. والفرق ده هو السبب إن أكل سليم بيتشال من…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>بين ٤٠ و١٤٠ فهرنهايت: منطقة الخطر اللي البكتيريا بتتضاعف فيها كل ٢٠ دقيقة</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/food-safety.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/food-safety.html</guid>
+    <description>البكتيريا بتتكاثر أسرع بين ٤٠ و١٤٠ فهرنهايت، وبتتضاعف في أقل من ٢٠ دقيقة. القواعد الرسمية: ساعتين برّه التلاجة، ١٤٠ للأكل السخن، و٤٠ أو أقل للتلاجة.</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html</guid>
+    <description>الترمومتر بيقول 96، وإنت حاسس إنك جوّه فرن. الفرق مش في إحساسك: الرطوبة بتتضاف لحرارة الهوا في معادلة، والرقم اللي بيطلع منها اسمه مؤشر الحرارة.</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>البرق: لما تسمع الرعد، الـ30 دقيقة بتبدأ إمتى؟</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/lightning-30.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/lightning-30.html</guid>
+    <description>البرق مش لازم يكون فوق دماغك عشان يوصلك. خدمة الأرصاد الجوية الأمريكية بتقولها صريح: لو سمعت الرعد، يبقى البرق قريب كفاية إنه يضربك.</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>البرق: قاعدة 30/30 — جزء من مقال شروحات ببساطة</title>
     <link>https://msalah3003-blip.github.io/sharh-bebasata/lightning-body.html</link>
     <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/lightning-body.html</guid>
     <description>البرق مش لازم يكون فوق دماغك عشان يوصلك. خدمة الأرصاد الجوية الأمريكية بتقولها صريح: لو سمعت الرعد، يبقى البرق قريب كفاية إنه يضربك. والغلط اللي بيتكرر إن</description>
-    <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
   </item>
   <item>
     <title>ليه الميكروويف بيسخّن الأكل من برّه الأول؟</title>
     <link>https://msalah3003-blip.github.io/sharh-bebasata/microwave.html</link>
     <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/microwave.html</guid>
     <description>الموجات بتخترق الأكل لعمق ١ إلى ١٫٥ بوصة بس، والمركز بيستوي بالتوصيل من برّه. الشرح كامل بمصادر رسمية: ليه الطبخ غير متساوي، وإيه اللي بيمنع البقع الباردة.</description>
-    <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
   </item>
   <item>
-    <title>بين ٤٠ و١٤٠ فهرنهايت: منطقة الخطر</title>
-    <link>https://msalah3003-blip.github.io/sharh-bebasata/food-safety.html</link>
-    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/food-safety.html</guid>
-    <description>البكتيريا بتتكاثر أسرع بين ٤٠ و١٤٠ فهرنهايت، وبتتضاعف في أقل من ٢٠ دقيقة. القواعد الرسمية: ساعتين برّه التلاجة، ١٤٠ للأكل السخن، و٤٠ أو أقل للتلاجة.</description>
-    <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    <title>الملح والصوديوم: الرقم على الملصق مش ملح، وإزاي تحوّله</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/salt-sodium.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/salt-sodium.html</guid>
+    <description>على أي علبة أكل هتلاقي رقم اسمه صوديوم، ومش هتلاقي كلمة ملح. الاتنين مش نفس الحاجة، والفرق بينهم هو اللي بيخلي الواحد يفتكر إنه بعيد عن الرقم اللي منظمة…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>حجم الحصة على ملصق الأكل مش توصية بعدد معين</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/serving-size.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/serving-size.html</guid>
+    <description>العلبة اللي مكتوب عليها 280 سعرة حرارية، الناس بتاخد الرقم ده كأنه وصف للعلبة كلها. وإدارة الغذاء والدواء الأمريكية (FDA) بتقول عكس كده بالظبط: الرقم على…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>كام ساعة نوم محتاج فعلًا؟ الجدول اللي بيحسبها بالعمر</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/sleep-hours.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/sleep-hours.html</guid>
+    <description>كام ساعة نوم محتاج فعلًا؟ الجدول اللي بيحسبها بالعمر</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>ابدأ من هنا: ٨ أرقام بتحكم يومك</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/start-here.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/start-here.html</guid>
+    <description>سلسلة من ٨ صفحات: النوم، الكافيين، فرشاة الأسنان، الشمس، الحرارة، أمان الأكل، تواريخ العلبة، والملح. كل صفحة برقمها ومصدرها.</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>إمتى تغيّر فرشاة الأسنان؟ الرقم اللي بتقوله الجمعية الأمريكية</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/toothbrush.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/toothbrush.html</guid>
+    <description>فرشاة الأسنان اللي واقفة في الكوباية من شهور، شعيراتها بقت مفتوحة ومضغوطة، وإنت لسه بتستخدمها. الجمعية الأمريكية لطب الأسنان عندها رقم واضح للحكاية دي…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>مؤشر الأشعة فوق البنفسجية: من 3 لـ7 محتاج حماية، ومن 8 وفوق حماية إضافية</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/uv-index.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/uv-index.html</guid>
+    <description>رقم صغير في تطبيق الطقس جنبه شمس صغيرة، ده مؤشر الأشعة فوق البنفسجية، وده اللي بيقولك إنت محتاج تحمي نفسك ولا لأ. الرقم مش عن الحرارة، ده عن الأشعة اللي…</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>إزاي تقلل مياه البيت؟ الأرقام اللي بتقولك تبدأ منين</title>
+    <link>https://msalah3003-blip.github.io/sharh-bebasata/water-use.html</link>
+    <guid isPermaLink="true">https://msalah3003-blip.github.io/sharh-bebasata/water-use.html</guid>
+    <description>المياه في البيت مش بتتصرف بالتساوي. فيه حاجتين بياخدوا نص الاستهلاك الداخلي تقريبًا، وفيه رقم صغير بيتكرر كل يوم وبيتجمّع لرقم كبير في آخر السنة.</description>
+    <pubDate>Sat, 26 Dec 2026 16:15:30 +0000</pubDate>
   </item>
 </channel></rss>
