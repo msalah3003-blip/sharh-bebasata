@@ -1,14 +1,12 @@
 name: ad strip before publish
 
-# 26 Dec (main): the ad networks are decided out of GitHub Pages. Source edits alone lose the race,
-# so this runs after any commit and before the page is served: strip the fingerprints, commit the
-# cleaned files back, and fail the run if anything survives.
+# 26 Dec (main): ad networks are decided out of GitHub Pages. Source edits alone lose the race,
+# so this runs after any commit and before the page is served: strip the fingerprints from every
+# HTML file, commit the cleaned files back, and fail the run if anything survives.
 
 on:
   push:
     branches: [main]
-    paths:
-      - '**.html'
   workflow_dispatch:
 
 permissions:
@@ -25,23 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Strip ad network code from every HTML file
-        run: |
-          python3 - <<'PYEOF'
-          import re, glob
-          FP = re.compile(r'nap5k|bauval|atOptions|highperformanceformat|effectivegatecpm|monetag', re.I)
-          DIV = re.compile(r'<div[^>]*class="[^"]*ad-slot[^"]*"[^>]*>(?:(?!</div>).)*?(?:nap5k|bauval|atOptions|monetag|highperformanceformat|effectivegatecpm)(?:(?!</div>).)*?</div>\s*', re.S|re.I)
-          SCR = re.compile(r'<script[^>]*>(?:(?!</script>).)*(?:nap5k|bauval|atOptions|monetag|highperformanceformat|effectivegatecpm)(?:(?!</script>).)*</script>\s*', re.S|re.I)
-          n = 0
-          for f in glob.glob('**/*.html', recursive=True):
-              s = open(f, encoding='utf-8', errors='ignore').read()
-              if not FP.search(s):
-                  continue
-              t = SCR.sub('', DIV.sub('', s))
-              open(f, 'w', encoding='utf-8').write(t)
-              n += 1
-          print(f'stripped {n} files')
-          PYEOF
+      - name: Strip ad network code
+        run: python3 .github/strip_ads.py
 
       - name: Fail if anything survived
         run: |
