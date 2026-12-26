@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121 | شروحات ببساطة</title>
-<meta name="description" content="الترمومتر بيقول 96، وإنت حاسس إنك جوّه فرن. الفرق مش في إحساسك: الرطوبة بتتضاف لحرارة الهوا في معادلة، والرقم اللي بيطلع منها اسمه مؤشر الحرارة."/>
+<title>حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟ · شروحات ببساطة</title>
+<meta name="description" content="حاسبة مؤشر الحرارة بمعادلة NWS: اكتب الحرارة والرطوبة واعرف الإحساس الفعلي ومستوى الخطر، بمصادر من NWS/NCEP."/>
 
 <link rel="canonical" href="https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html"/>
 <meta property="og:type" content="article"/>
@@ -54,89 +54,78 @@ footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(
 <body><div class="wrap">
 <header class="top"><p class="brand">شروحات ببساطة</p><p class="tag">سؤال واحد في كل شرح، وكل رقم بمصدره</p></header>
 
-<h1>مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121</h1>
-<p class="lede">الترمومتر بيقول 96، وإنت حاسس إنك جوّه فرن. الفرق مش في إحساسك: الرطوبة بتتضاف لحرارة الهوا في معادلة، والرقم اللي بيطلع منها اسمه مؤشر الحرارة. وده الرقم اللي المفروض تاخد قرارك عليه، مش حرارة الهوا لوحدها.</p>
-<div class="cta-sub" style="margin:20px 0;padding:16px 18px;border:1px solid #113a5e;border-radius:14px;background:#f1f5fa">
-<p style="margin:0 0 12px;font-weight:600">الفيديو الكامل على يوتيوب، والشرح المكتوب تحت في المقال.</p>
-<a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" target="_blank" rel="noopener" style="display:inline-block;padding:11px 20px;background:#113a5e;color:#fff;border-radius:9px;text-decoration:none;font-weight:600" data-goatcounter-click="sub-sharh-bebasata-heat-index">اشترك في شروحات ببساطة</a>
+<h1>حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟</h1>
+<p class="lede">اكتب حرارة الجو والرطوبة النسبية، والحاسبة تطلعلك مؤشر الحرارة (الإحساس الفعلي) بمعادلة هيئة الأرصاد الأمريكية نفسها، وتقولك مستوى الخطر. الأرقام من صفحة معادلة مؤشر الحرارة عند المركز الوطني للتنبؤ الجوي (NWS/NCEP)، ومستويات الخطر من خريطة مؤشر الحرارة الرسمية عند NWS.</p>
+
+<div dir="rtl" style="margin:24px 0;padding:18px;border:1px solid #cfdbe4;border-radius:14px;background:#f7fafc">
+  <label for="hi-t" style="display:block;margin:0 0 6px;font-weight:600">حرارة الجو (مئوية)</label>
+  <input id="hi-t" type="number" value="35" step="0.5" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+  <label for="hi-rh" style="display:block;margin:0 0 6px;font-weight:600">الرطوبة النسبية (%)</label>
+  <input id="hi-rh" type="number" value="65" step="1" min="0" max="100" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:16px">
+  <button id="hi-go" type="button" style="width:100%;padding:13px;border:0;border-radius:10px;background:#113a5e;color:#fff;font-size:17px;font-weight:700;cursor:pointer">احسب</button>
+  <div id="hi-out" aria-live="polite" style="margin-top:16px"></div>
 </div>
 
-<p><img alt="An outdoor thermometer fixed to a wooden wall." src="https://msalah3003-blip.github.io/oneworld-explained/sharh-bebasata-202612-heat-index.jpg" /></p><p>الصورة: «ميزان حرارة خارجي على خشب»، Naoag، CC BY 4.0. (<a href="https://commons.wikimedia.org/wiki/File:Thermometer_an_einem_Stadl.jpg" rel="noopener nofollow" target="_blank">صفحة الملف</a>).</p><img alt="ميزان حرارة خارجي على خشب" src="https://msalah3003-blip.github.io/sharh-bebasata/11-heat-index.png" />
+<h2>المعادلة اللي الحاسبة بتستخدمها</h2>
+<p>المعادلة هي انحدار روثفوس (Rothfusz)، منشور في ملحق تقني لهيئة الأرصاد الأمريكية سنة ١٩٩٠، ومكتوبة على صفحة المركز الوطني للتنبؤ الجوي. الحاسبة بتحوّل الحرارة من مئوية لفهرنهايت، وبتطبّق المعادلة، وبترجع الرقم بـ°م و°ف.</p>
+<p>وفي ملاحظة مهمة على نفس الصفحة الرسمية: النتيجة ممكن تبقى بلا معنى خارج نطاق الحرارة والرطوبة اللي بتغطيه الخريطة. عشان كده الحاسبة بتحذّر لو الرقم بعيد عن النطاق.</p>
 
-<figure><figcaption>فيديو من قناة «شروحات ببساطة»: <a href="https://www.youtube.com/watch?v=I2vo6TGbc9Y" rel="noopener nofollow" target="_blank">مؤشر الحرارة: لماذا تحس بحرارة أعلى من الترمومتر؟</a></figcaption></figure>
-
-<h3>يعني إيه مؤشر الحرارة؟</h3>
-<p>خدمة الأرصاد الجوية الأمريكية بتعرّفه كده: مقياس لقد إيه الجو حار فعلًا لما تحسب الرطوبة النسبية مع حرارة الهوا. الرقم مش حرارة الهوا، ده الإحساس الحقيقي.</p>
-<h3>المثال اللي بيوضح الفرق كله</h3>
-<p>حرارة الهوا 96 فهرنهايت، والرطوبة النسبية 65%، يبقى مؤشر الحرارة 121 فهرنهايت. فرق 25 درجة بين اللي الترمومتر بيقوله واللي جسمك بيحسه. وفي الخريطة، المنطقة الحمرا اللي من غير أرقام معناها خطر شديد.</p>
-<h3>الشمس بتغيّر الرقم</h3>
-<p>أرقام مؤشر الحرارة اتحسبت على الظل والهوا الهادي. الوقوف في شمس مباشرة بيزوّد المؤشر لحد 15 فهرنهايت. يعني نفس اليوم اللي شايف فيه الرقم ده في الظل، في الشمس بيبقى أسوأ بكتير.</p>
-<p>وفي نفس الصفحة تحذير تاني: الرياح القوية، خصوصًا مع هوا حار وجاف جدًا، بتبقى خطيرة جدًا، مش لطيفة زي ما الناس بتفتكر.</p>
-<h3>لو شغلك أو تمرينك في الشمس: مؤشر WBGT</h3>
-<p>فيه مؤشر تاني اسمه Wet Bulb Globe Temperature، بيستخدم الحرارة والرطوبة والرياح والإشعاع الشمسي وبيانات تانية. الصفحة بتوصفه بأنه مؤشر فعّال للإجهاد الحراري للناس اللي بتتحرك: عمال الشغل الخارجي والرياضيين. والكلية الأمريكية للطب الرياضي بتبني إرشاداتها لشدة التمرين عليه، وبرامج رياضية في مدارس بتستخدمه. وده اللي بيخليه أنفع من حرارة الهوا لو إنت بتتمرن أو بتشتغل بره.</p>
-<h3>توصيات OSHA للشغل الخارجي</h3>
-<ul>
-<li>تعويد العمال على الحرارة من أول يوم، وبعد أي غياب طويل</li>
-<li>توفير ظل في مكان الشغل</li>
- 
-<li>جدولة الشغل بدري أو بعد العصر</li>
-<li>نظام شغل وراحة</li>
-<li>تقليل الشغل المجهد زي شيل الأحمال الثقيلة</li>
-<li>تبديل العمال لما يلزم</li>
-</ul>
-<h3>HeatRisk: توقع، ومش إنذار</h3>
-<p>عندهم كمان HeatRisk: لون ورقم لكل مكان من النهارده لسبعة أيام. بياخد في اعتباره قد إيه الحرارة أعلى من الطبيعي في مكانك، ووقت السنة، ومدة الحرارة غير العادية، وهل الليل بيبرد ولا الحرارة بتكمل للنهار اللي بعده، وهل المستويات دي بتزيد خطر مشاكل الحرارة حسب معايير الصحة الأمريكية. بس الصفحة بتقول صريح إنه منتج تجريبي ومش مدعوم على مدار الساعة. وفيه تفاصيل أكتر في <a href="https://sharh-bebasata.blogspot.com/2026/12/blog-post_356.html" rel="noopener nofollow" target="_blank">كيف يبرد المكيف الغرفة؟ ولماذا لا يخلق البرودة؟</a>.</p>
-<h3>الخلاصة العملية</h3>
-<p>لو الرقم اللي بتشوفه حرارة الهوا بس، إنت لسه مش عارف إنت في إيه. دوّر على مؤشر الحرارة، وافتكر إن الشمس بتزوّد لحد 15 درجة، وإن الليل الحار جزء من الخطر مش راحة منه.</p>
-<p>المصدر: خدمة الأرصاد الجوية الأمريكية، صفحة أدوات توقع الحرارة: <a href="https://www.weather.gov/safety/heat-index" rel="noopener nofollow" target="_blank">weather.gov</a></p>
-
-<h3>اقرأ كمان</h3><ul><li><a href="uv-index.html">مؤشر الأشعة فوق البنفسجية: من 3 لـ7 محتاج حماية، ومن 8 وفوق حماية إضافية</a></li><li><a href="lightning-30.html">البرق: لما تسمع الرعد، الـ30 دقيقة بتبدأ إمتى؟</a></li><li><a href="water-use.html">إزاي تقلل مياه البيت؟ الأرقام اللي بتقولك تبدأ منين</a></li></ul><p>شوف الفيديوهات على قناة <a href="https://www.youtube.com/channel/UC-IX8wHjWiMW32Fi5Qklj7Q" rel="noopener nofollow" target="_blank">شروحات ببساطة</a> على يوتيوب.</p>
-
-<p>المقال ده يجاوب على سؤال واحد: ليه إحساسك بالحرارة مختلف عن الرقم اللي في تطبيق الطقس. والكتاب «الرقم اللي بيفرق» فيه الرقم ده مع مصدره، ومعه باقي أرقام يومك، وملحق تحسب بيه بنفسك.</p>
-<p><a href="https://salahstar865.gumroad.com/l/al-raqam?utm_source=sharh-bebasata&utm_medium=post" rel="noopener nofollow" target="_blank">الرقم اللي بيفرق — محمد صلاح · 4.99$</a></p>
-
-<h2>المعادلة: متغيرين بس، وده قوتها وضعفها</h2>
-<p>مؤشر الحرارة اتصمم سنة ١٩٧٩ على يد روبرت ستيدمان، وهو بيقيس الحرارة «كما بيحسها الإنسان» في الظل، بجمع حرارة الهوا مع الرطوبة النسبية. التعريف الدقيق: مؤشر الحرارة هو درجة حرارة الهوا الجاف اللي كانت هتحس بنفس الإحساس لو ضغط بخار المية كان ١٫٦ كيلوباسكال.</p>
-<p>والرقم ده مبني على افتراضات: وزن وطول جسم معين، وملابس معينة، ونشاط معين. يعني هو مؤشر لمتوسط شخص، مش لكل شخص. وفيه ملاحظة تقنية مهمة: المعادلة بيتقال إنها صالحة فقط لو الحرارة ٢٧ درجة مئوية أو أكتر.</p>
-<p>والضعف الأساسي إنه بياخد متغيرين بس: حرارة الظل والرطوبة. الرياح والإشعاع الشمسي مش في الحساب، ولذلك بيتقال إنه «تقدير محدود» للراحة الحرارية، مش قياس كامل.</p>
-<h2>ليه الرطوبة بتخنق التبريد؟</h2>
-<p>جسمك بيبرد نفسه أساسًا بتبخير العرق. البخير محتاج مكان في الهوا يستقبله، ولو الهوا مشبع بالرطوبة، البخار مش هيلاقي مكان، والتبخير بيبطأ، والتبريد بيقل. النتيجة إن نفس الحرارة بتحسها أعلى.</p>
-<p>وفيه سقف نظري للحكاية: درجة حرارة المصباح المبلل (wet-bulb) المستمرة عند حوالي ٣٥ درجة مئوية بتعتبر الحد اللي الجسم عنده ما يقدرش يطرد حرارته الزيادة. الرقم ده مش مؤشر الحرارة، لكنه بيوضح إن الرطوبة مش رفاهية في الحساب، هي العامل اللي بيحدد إن كان الجسم قادر يبرد أصلًا.</p><p>اللي بيتابع شروحات ببساطة بيشوف الخطوات كاملة قدامه بدل ما يقراها بس: بنجرّب، وبنغلط، وبنصحّح على الهوا. الاشتراك مجاني، وبيخليك تلاقي الفيديو اللي محتاجه وقت ما تحتاجه.</p>
-<h2>فين الرقم بيغلط؟</h2>
-<table>
-<thead><tr><th>الحالة</th><th>المؤشر بيقول إيه</th></tr></thead>
+<h2>مستويات الخطر (من خريطة NWS)</h2>
+<table style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">مؤشر الحرارة</th><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">المستوى</th><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">معناه</th></tr></thead>
 <tbody>
-<tr><td>في الظل والهوا هادي</td><td>الرقم الأدق (ده اللي اتحسب عليه)</td></tr>
-<tr><td>في شمس مباشرة</td><td>زوّد لحد ١٥ فهرنهايت على الرقم</td></tr>
-<tr><td>رياح قوية مع هوا حار جاف</td><td>خطر شديد، والمؤشر بيقلل من حجمه</td></tr>
-<tr><td>حرارة أقل من ٢٧°م</td><td>المعادلة خارج نطاق صلاحيتها</td></tr>
-</tbody></table>
+<tr><td style="border:1px solid #dde3ea;padding:8px">أقل من ٢٧°م (٨٠°ف)</td><td style="border:1px solid #dde3ea;padding:8px">مفيش تحذير</td><td style="border:1px solid #dde3ea;padding:8px">الإحساس قريب من الحرارة الفعلية</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٢٦٫٧–٣٢٫٢°م</td><td style="border:1px solid #dde3ea;padding:8px">Caution · حذر</td><td style="border:1px solid #dde3ea;padding:8px">تعب مع التعرض الطويل أو المجهود</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٣٢٫٢–٣٩٫٤°م</td><td style="border:1px solid #dde3ea;padding:8px">Extreme Caution · حذر شديد</td><td style="border:1px solid #dde3ea;padding:8px">احتمال إجهاد حراري مع المجهود</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٣٩٫٤–٥١٫٧°م</td><td style="border:1px solid #dde3ea;padding:8px">Danger · خطر</td><td style="border:1px solid #dde3ea;padding:8px">إجهاد حراري محتمل، وضربة شمس ممكنة مع التعرض المستمر</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٥١٫٧°م وأكتر</td><td style="border:1px solid #dde3ea;padding:8px">Extreme Danger · خطر شديد</td><td style="border:1px solid #dde3ea;padding:8px">ضربة شمس محتملة</td></tr>
+</tbody>
+</table>
 
+<h2>إيه اللي بيحصل في الجسم</h2>
+<p>هيئة الأرصاد الأمريكية بتشرح إن الجسم بيبرد نفسه بالعرق، ولما الرطوبة تبقى عالية العرق مش بيتبخر، فالتبريد بيوقف. وده اللي يخلّي حرارة ٣٥ مع رطوبة ٦٥ أصعب من حرارة ٤٠ مع هوا جاف. وأعراض الإجهاد الحراري وضربة الشمس على صفحة NWS عن أمراض الحرارة: تشنجات، ثم إجهاد (دوخة، عرق غزير، غثيان)، ثم ضربة شمس (جسم ساخن، ارتباك).</p>
 
-<h2>الرقم في مصر: ساحل وصحرا</h2>
-<p>نفس الحرارة في مكانين مش نفس الإحساس. الإسكندرية برطوبة ساحلية عالية، فـ٣٥ درجة فيها بتحسها أعلى بكتير من ٣٥ في مكان جاف. وفي الصحرا، الرطوبة قليلة والتبخير سريع، فالرقم أقل، لكن الخطر مش صفر: الشمس المباشرة والجفاف بيخلوا الجسم يخسر مية بسرعة من غير ما تحس بالعطش.</p>
-<p>وده سبب إن الرقم اللي في تطبيق الطقس مش كفاية لوحده: لازم تعرف الرطوبة، وتعرف إنك في الشمس ولا في الظل، وتعرف إنك بتتحرك ولا قاعد.</p>
-<h2>خطة عملية للشغل والتمرين</h2>
-<p>من توصيات السلامة المهنية: التعويد على الحرارة (acclimatization) ضروري، خصوصًا بعد غياب طويل أو أول موجة حر، لأن الجسم بيحتاج وقت يبني التحمل. والسوايل الكافية (مية ومشروبات رياضية) جزء من الخطة، مش اختيار.</p>
-<p>وفيه عوامل خطر بتتنسى: النشاط البدني الثقيل، والملابس اللي بتحبس الحرارة، وقلة التعرض السابق للحرارة. والتأثير مش على الإحساس بس: الإجهاد الحراري بيأثر على الحركة الدقيقة والقدرة على التركيز، وده معناه إن الشغل اللي محتاج دقة بيتأثر قبل ما تحس إنك تعبان.</p>
-<p>والقاعدة العملية اللي بتشتغل: بدري أو بعد العصر، وظل حقيقي، وراحة قبل ما تحتاجها، وشخص تاني يعرف إنك في الشغل ده ويتابعك. ولو حسيت بدوخة أو صداع أو توقف عن التعرق، اخرج من الشمس فورًا.</p>
-<h2>الخلاصة</h2>
-<p>مؤشر الحرارة بيترجم حرارة الهوا + الرطوبة لإحساس، وده أنفع من الترمومتر لوحده. لكنه محسوب للظل والهوا الهادي، وبيقلل من خطر الشمس والرياح، وصالح للحرارة العالية بس. ولو بتتمرن أو بتشتغل بره، مؤشر WBGT أنسب، لأنه بياخد الشمس والرياح في الحساب.</p>
-<p>ولو الموضوع شدك، اقرا <a href="sleep-hours.html">كام ساعة نوم محتاج فعلًا؟</a> و<a href="https://sharh-bebasata.blogspot.com/2026/12/blog-post_09.html" rel="noopener nofollow" target="_blank">ليه بتتثاءب لما تشوف حد بيتثاءب؟</a> و<a href="https://sharh-bebasata.blogspot.com/2026/12/pressure-cooker-boiling-point.html" rel="noopener nofollow" target="_blank">البرستو: ليه الأكل بيستوي أسرع؟</a> و<a href="https://sharh-bebasata.blogspot.com/2026/12/blog-post_701.html" rel="noopener nofollow" target="_blank">ليه بنحس إن الوقت بيمشي أسرع كل ما نكبر؟</a>، وكل الشروحات على <a href="https://sharh-bebasata.blogspot.com/" rel="noopener nofollow" target="_blank">صفحة المدونة الرئيسية</a>.</p>
-<p><strong>حسابنا: (٩٦ − ٣٢) × ٥ ÷ ٩ = ٣٥٫٦ درجة مئوية، وده اللي بيفسّر ليه الإحساس بالحرارة أعلى من الرقم.</strong></p>
-
-<div class="vid" style="position:relative;padding-bottom:56.25%;height:0;margin:20px 0"><iframe src="https://www.youtube-nocookie.com/embed/I2vo6TGbc9Y?rel=0" title="مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
-<p style="margin:22px 0 0"><strong>سؤال:</strong> لو مؤشر الحرارة عندك ١٠٥، هتغيّر خطتك للشغل برّه إزاي؟</p>
-<p style="margin:26px 0 0;font-size:15px">الأصل على مدونة شروحات ببساطة: <a href="https://sharh-bebasata.blogspot.com/2026/12/heat-index.html" rel="noopener" target="_blank">نفس الموضوع هناك</a></p>
 <h2>المصادر</h2>
 <ul class="srcs">
-<li>إن مؤشر الحرارة مقياس لإحساس الحرارة بجمع حرارة الهوا مع الرطوبة النسبية، وإن الجسم بيبرد نفسه بالتبخير وإن الرطوبة العالية بتقلله، وإن المؤشر اتصمم سنة ١٩٧٩ على يد روبرت ستيدمان مع افتراضات عن الجسم والملابس والنشاط، وإن تعريفه الدقيق مرتبط بضغط بخار ١٫٦ كيلوباسكال، وإن المعادلة صالحة فقط عند ٢٧°م أو أكتر، وإنه بياخد متغيرين بس فيبقى تقديرًا محدودًا، وإن حرارة المصباح المبلل المستمرة عند حوالي ٣٥°م هي حد طرد الحرارة: ويكيبيديا الإنجليزية، «Heat index»: <a href="https://en.wikipedia.org/wiki/Heat_index" rel="noopener nofollow" target="_blank">en.wikipedia.org</a></li>
-<li>إن مؤشر الحرارة بيقيس قد إيه الجو حار فعلًا لما تُحسب الرطوبة النسبية مع حرارة الهوا، وإن الأرقام اتحسبت لظروف الظل والهوا الهادي وإن الشمس المباشرة ممكن تزوّد المؤشر لحد ١٥ فهرنهايت، وإن الرياح القوية مع هوا حار جاف خطيرة جدًا، وإن WBGT بيستخدم الحرارة والرطوبة والرياح والإشعاع الشمسي ويكون أنفع للعاملين والرياضيين، وإن الكلية الأمريكية للطب الرياضي بتبني إرشاداتها عليه: خدمة الأرصاد الجوية الأمريكية (NWS)، «Heat Index»: <a href="https://www.weather.gov/safety/heat-index" rel="noopener nofollow" target="_blank">weather.gov</a></li>
-<li>إن WBGT مؤشر للإجهاد الحراري بيجمع الحرارة والرطوبة والرياح والإشعاع الشمسي: ويكيبيديا الإنجليزية، «Wet-bulb globe temperature»: <a href="https://en.wikipedia.org/wiki/Wet-bulb_globe_temperature" rel="noopener nofollow" target="_blank">en.wikipedia.org</a></li>
-<li>إن عوامل خطر الإجهاد الحراري في الشغل تشمل النشاط البدني الثقيل والظروف الحارة وقلة التعويد على الحرارة والملابس اللي بتحبس الحرارة، وإن التعويد على الحرارة بياخد وقت، وإن السوايل الكافية وتوفير الظل وتحسين التهوية من إجراءات الوقاية: إدارة السلامة والصحة المهنية الأمريكية (OSHA)، «Heat — Overview»: <a href="https://www.osha.gov/heat-exposure" rel="noopener nofollow" target="_blank">osha.gov</a></li>
-<li>إن الحرارة الشديدة والرطوبة خطر على الصحة العامة وبيزيدوا مع تغير المناخ: منظمة الصحة العالمية، «Climate change: heat and health»: <a href="https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health" rel="noopener nofollow" target="_blank">who.int</a></li>
+<li><a href="https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml" rel="noopener" target="_blank">NWS/NCEP: The Heat Index Equation (Rothfusz 1990)</a></li>
+<li><a href="https://www.weather.gov/safety/heat-index" rel="noopener" target="_blank">NWS: Heat Forecast Tools (خريطة مؤشر الحرارة)</a></li>
+<li><a href="https://www.weather.gov/safety/heat-illness" rel="noopener" target="_blank">NWS: Heat Cramps, Exhaustion, Stroke</a></li>
 </ul>
-<p class="next-in-series" style="margin:26px 0 10px;padding:14px 16px;border:1px solid #d5e0ea;border-radius:12px;background:#f6f9fc">التالي في السلسلة: <a href="food-safety.html">منطقة الخطر ٤٠–١٤٠</a> · <a href="start-here.html">كل السلسلة</a></p>
+<p>آخر تحقق من المصادر: ٢٦ ديسمبر ٢٠٢٦ — ٣ مصادر اتفتحت.</p>
+<p>الشرح الكامل لمؤشر الحرارة والقواعد اللي وراه: <a href="https://sharh-bebasata.blogspot.com/2026/12/heat-index.html" rel="noopener" target="_blank">المقال على مدونة شروحات ببساطة</a>.</p>
+
+<script>
+(function(){
+  function hiF(T, RH){
+    return -42.379 + 2.04901523*T + 10.14333127*RH - 0.22475541*T*RH
+      - 0.00683783*T*T - 0.05481717*RH*RH + 0.00122874*T*T*RH
+      + 0.00085282*T*RH*RH - 0.00000199*T*T*RH*RH;
+  }
+  function calc(){
+    var tc = parseFloat(document.getElementById('hi-t').value);
+    var rh = parseFloat(document.getElementById('hi-rh').value);
+    var out = document.getElementById('hi-out');
+    if (isNaN(tc) || isNaN(rh) || rh < 0 || rh > 100) { out.innerHTML = '<p style="color:#8a1c1c;margin:0">اكتب حرارة ورطوبة صحيحة (٠–١٠٠٪).</p>'; return; }
+    var tf = tc * 9/5 + 32;
+    var f = hiF(tf, rh);
+    var c = (f - 32) * 5/9;
+    var level, color, note;
+    if (f < 80) { level = 'مفيش تحذير'; color = '#2e7d32'; note = 'الإحساس قريب من الحرارة الفعلية.'; }
+    else if (f < 90) { level = 'Caution · حذر'; color = '#9a7d00'; note = 'تعب ممكن مع التعرض الطويل أو المجهود.'; }
+    else if (f < 103) { level = 'Extreme Caution · حذر شديد'; color = '#b35c00'; note = 'احتمال إجهاد حراري مع المجهود.'; }
+    else if (f < 125) { level = 'Danger · خطر'; color = '#b3261e'; note = 'إجهاد حراري محتمل، وضربة شمس ممكنة مع التعرض المستمر.'; }
+    else { level = 'Extreme Danger · خطر شديد'; color = '#7f0000'; note = 'ضربة شمس محتملة.'; }
+    var warn = (tc < 26.7 || tc > 43.3 || rh < 13) ? '<p style="margin:10px 0 0;color:#8a3b12">النطاق ده بره نطاق الخريطة الرسمية، فالرقم تقريبي وممكن يبقى بلا معنى.</p>' : '';
+    out.innerHTML = '<div style="padding:14px;border-radius:12px;background:#fff;border:1px solid #cfdbe4">'
+      + '<p style="margin:0 0 8px;font-size:20px;font-weight:700">مؤشر الحرارة: ' + c.toFixed(1) + '°م</p>'
+      + '<p style="margin:0 0 8px">بالفهرنهايت: ' + f.toFixed(1) + '°ف · الحرارة اللي كتبتها: ' + tc + '°م · الرطوبة: ' + rh + '٪</p>'
+      + '<p style="margin:0 0 8px"><strong style="color:' + color + '">' + level + '</strong> — ' + note + '</p>'
+      + warn + '</div>';
+  }
+  document.getElementById('hi-go').addEventListener('click', calc);
+  calc();
+})();
+</script>
 <footer>
 <p>القناة على يوتيوب: <a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" rel="noopener" data-goatcounter-click="sub-sharh-bebasata-heat-index">اشترك في شروحات ببساطة</a></p>
 
