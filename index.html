@@ -103,5 +103,15 @@ footer{margin-top:40px;color:var(--mut);font-size:14px}
 </div>
 <footer>الأرقام في الصفحة دي منقولة من مصادرها الرسمية والمصدر مكتوب جنب كل رقم. الصفحة مش بتضيف رقم من عندها.</footer>
 </div>
+<script>
+(function(){try{
+ var site='sharh-bebasata';
+ var p=location.pathname.replace(/index\.html$/,'').replace(/\/+$/,'');
+ var slug=p.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,58);
+ var key='pv-'+site+(slug?'-'+slug:'-home');
+ fetch('https://abacus.jasoncameron.dev/hit/oneworld-evo/'+key+'?t='+Date.now(),
+       {mode:'no-cors',keepalive:true}).catch(function(){});
+}catch(e){}})();
+</script>
 </body>
 </html>

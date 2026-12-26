@@ -105,5 +105,15 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid #d5dee8;font-size:.
 <p style="margin:0"><a href="https://msalah3003-blip.github.io/sharh-bebasata/archive.html" style="color:#2b4a6f">All شروحات ببساطة articles</a> · <a href="https://msalah3003-blip.github.io/" style="color:#2b4a6f">All sites</a></p>
 </div>
 <!-- AD SLOT 3 (الفوتر — ديسكتوب بس) — فاضي لحد ما zone id يجي من محمد -->
+<script>
+(function(){try{
+ var site='sharh-bebasata';
+ var p=location.pathname.replace(/index\.html$/,'').replace(/\/+$/,'');
+ var slug=p.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,58);
+ var key='pv-'+site+(slug?'-'+slug:'-home');
+ fetch('https://abacus.jasoncameron.dev/hit/oneworld-evo/'+key+'?t='+Date.now(),
+       {mode:'no-cors',keepalive:true}).catch(function(){});
+}catch(e){}})();
+</script>
 </body>
 </html>
