@@ -6,4 +6,3 @@
 
 ## الإعلانات
 
-بلوك واحد قبل `</body>` في كل صفحة: ٣ خانات أدسثرا (atOptions + bauval) + ٤ تاجات مونيتاج (nap5k). مفيش popunder ولا smartlink ولا OnClick.
