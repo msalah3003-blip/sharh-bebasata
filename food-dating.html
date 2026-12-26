@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>تاريخ العلبة مش تاريخ انتهاء: إزاي تقرا التواريخ على الأكل صح | شروحات ببساطة</title>
-<meta name="description" content="التاريخ اللي على العلبة بيقولك حاجة واحدة في الغالب: إمتى الأكل بيبقى في أحسن حالته. مش بيقولك إمتى يبقى خطر. والفرق ده هو السبب إن أكل سليم بيتشال من…"/>
+<title>حاسبة تواريخ الأكل: العلبة دي تتاكل ولا تترمي؟ · شروحات ببساطة</title>
+<meta name="description" content="حاسبة: اختار نوع الأكل والتخزين والتاريخ اللي على العلبة، واعرف إيه معنى التاريخ، والمدة الآمنة في التلتاجة أو الفريزر، بأرقام من FoodSafety.gov وFSIS."/>
 
 <link rel="canonical" href="https://msalah3003-blip.github.io/sharh-bebasata/food-dating.html"/>
 <meta property="og:type" content="article"/>
@@ -51,87 +51,137 @@ footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(
 <body><div class="wrap">
 <header class="top"><p class="brand">شروحات ببساطة</p><p class="tag">سؤال واحد في كل شرح، وكل رقم بمصدره</p></header>
 
-<h1>تاريخ العلبة مش تاريخ انتهاء: إزاي تقرا التواريخ على الأكل صح</h1>
-<p class="lede">التاريخ اللي على العلبة بيقولك حاجة واحدة في الغالب: إمتى الأكل بيبقى في أحسن حالته. مش بيقولك إمتى يبقى خطر. والفرق ده هو السبب إن أكل سليم بيتشال من غير داعي.</p>
-<div class="cta-sub" style="margin:20px 0;padding:16px 18px;border:1px solid #113a5e;border-radius:14px;background:#f1f5fa">
-<p style="margin:0 0 12px;font-weight:600">الفيديو الكامل على يوتيوب، والشرح المكتوب تحت في المقال.</p>
-<a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" target="_blank" rel="noopener" style="display:inline-block;padding:11px 20px;background:#113a5e;color:#fff;border-radius:9px;text-decoration:none;font-weight:600" data-goatcounter-click="sub-sharh-bebasata-food-dating">اشترك في شروحات ببساطة</a>
+<h1>حاسبة تواريخ الأكل: العلبة دي تتاكل ولا تترمي؟</h1>
+<p class="lede">اختار نوع الأكل، وفين محفوظ، وإيه التاريخ المكتوب على العلبة — والحاسبة تقولك إيه معنى التاريخ ده، والمدة الآمنة اللي بيحددها مصدر رسمي، والفرق بين الاتنين. الأرقام كلها من جدول التخزين البارد في FoodSafety.gov (USDA/FSIS) ومن صفحة FSIS عن تواريخ المنتجات.</p>
+
+<div id="fd-tool" dir="rtl" style="margin:24px 0;padding:18px;border:1px solid #cfdbe4;border-radius:14px;background:#f7fafc">
+  <h2 style="margin:0 0 12px;font-size:1.15rem">١) الأكل والتخزين</h2>
+  <label for="fd-food" style="display:block;margin:0 0 6px;font-weight:600">نوع الأكل</label>
+  <select id="fd-food" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+    <option value="cooked">لحوم أو دواجن مطبوخة / بقايا</option>
+    <option value="poultry">دواجن نيئة (كاملة أو قطع)</option>
+    <option value="sausage">سجق نيء</option>
+    <option value="deli">لانشون أو لحوم باردة، العلبة مفتوحة</option>
+    <option value="pizza">بيتزا</option>
+    <option value="soup">شوربة أو يخنة</option>
+    <option value="salad">سلطة فيها بيض أو دجاج أو تونة أو مكرونة</option>
+    <option value="eggs">بيض نيء في القشرة</option>
+    <option value="boiled">بيض مسلوق</option>
+    <option value="canned">معلبات لحوم مفتوحة</option>
+  </select>
+
+  <label for="fd-store" style="display:block;margin:0 0 6px;font-weight:600">محفوظ فين</label>
+  <select id="fd-store" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+    <option value="fridge">التلتاجة (٤°م أو أقل)</option>
+    <option value="freezer">الفريزر (−١٨°م أو أقل)</option>
+    <option value="room">بره التلتاجة</option>
+  </select>
+
+  <h2 style="margin:6px 0 12px;font-size:1.15rem">٢) التاريخ اللي على العلبة</h2>
+  <label for="fd-type" style="display:block;margin:0 0 6px;font-weight:600">نوع العبارة</label>
+  <select id="fd-type" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+    <option value="best">Best if Used By / أفضل قبل</option>
+    <option value="use">Use-By / يُستخدم قبل</option>
+    <option value="sell">Sell-By / يُباع قبل</option>
+    <option value="freeze">Freeze-By / يُجمّد قبل</option>
+    <option value="none">مفيش تاريخ على العلبة</option>
+  </select>
+
+  <label for="fd-date" style="display:block;margin:0 0 6px;font-weight:600">التاريخ المكتوب</label>
+  <input id="fd-date" type="date" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:16px">
+
+  <button id="fd-go" type="button" style="width:100%;padding:13px;border:0;border-radius:10px;background:#113a5e;color:#fff;font-size:17px;font-weight:700;cursor:pointer">احسب</button>
+
+  <div id="fd-out" aria-live="polite" style="margin-top:16px"></div>
 </div>
 
-<p><img alt="A printed best-before date and lot number on food packaging. Illustrative." src="https://msalah3003-blip.github.io/oneworld-explained/sharh-bebasata-202612-food-dating.jpg" /></p><p>مراكز السيطرة على الأمراض (CDC) بتنشر إرشادات عن حفظ الأكل وسلامة الغذاء. (<a href="https://www.cdc.gov/" rel="noopener nofollow" target="_blank">cdc.gov</a>)</p><p>الصورة: «تاريخ أفضل قبل الاستهلاك مطبوع على عبوة»، Sir James، CC0. (صورة توضيحية) (<a href="https://commons.wikimedia.org/wiki/File:2011-07-08_MHD.JPG" rel="noopener nofollow" target="_blank">صفحة الملف</a>).</p><img alt="تاريخ مطبوع على علبة طعام" src="https://msalah3003-blip.github.io/sharh-bebasata/19-food-dating.png" />
-
-<figure><figcaption>فيديو من قناة «شروحات ببساطة»: <a href="https://www.youtube.com/watch?v=cct3IBKXpu8" rel="noopener nofollow" target="_blank">تاريخ العلبة مش تاريخ انتهاء: إزاي تقرا التواريخ على الأكل صح</a></figcaption></figure>
-
-<h3>نوعين تواريخ، مش نوع واحد</h3>
-<p>خدمة سلامة الأغذية الأمريكية بتقسّم التواريخ لنوعين. الأول تاريخ مفتوح، وهو تاريخ تقويم بيحطه المصنع أو المحل، وبيقول للمشتري قد إيه المنتج بيفضل في أحسن جودة، وبيساعد المحل يقرر يعرضه للبيع لحد إمتى. والتاني تاريخ مغلق، وهو كود من حروف وأرقام بيحدد تاريخ ووقت الإنتاج.</p>
-<h3>هل التاريخ إجباري؟</h3>
-<p>لا، إلا في حالة واحدة: حليب الأطفال. القوانين الفيدرالية ما بتطلبش تواريخ على باقي الأكل. وفي اللحوم والدواجن والبيض اللي تحت إشراف الخدمة، التاريخ اختياري، وبشرط يكون صادق ومش مضلل: لازم يعرض الشهر واليوم، والمنتجات اللي بتتحفظ على الرف أو المجمدة لازم تعرض السنة كمان، وجنب التاريخ لازم عبارة توضح معناه زي «يُستخدم قبل».</p>
-<h3>العبارات اللي على العلبة ومعناها</h3>
-<ul>
-<li>«Best if Used By»: المنتج في أحسن طعم وجودة لحد التاريخ ده. مش تاريخ شراء، ومش تاريخ سلامة.</li>
-<li>«Sell-By»: رسالة للمحل، بتقول له لحد إمتى يعرض المنتج. مش تاريخ سلامة.</li>
-<li>«Use-By»: آخر تاريخ للجودة في أحسن حالتها. ومش سلامة، إلا لو كان على حليب أطفال.</li>
-<li>«Freeze-By»: إمتى تجمّد المنتج عشان تحافظ على جودته. مش تاريخ شراء ولا سلامة.</li>
-</ul>
-<h3>يعني بعد التاريخ يترمي؟</h3>
-<p>الصفحة واضحة: بعد التاريخ، المنتج بيفضل سليم لو اتعامل صح، لحد ما تبان عليه علامات البوظان: ريحة غريبة، أو طعم، أو ملمس مختلف. وفي علامة مهمة بتقولها الصفحة: تغيّر لون اللحوم أو الدواجن مش دليل على البوظان. والمنتج اللي ما بتبانش عليه علامات بوظان يبقى سليم، وينفع يتباع ويتبرع ويتاكل بعد التاريخ.</p>
-<h3>التاريخ بيتحدد إزاي؟</h3>
-<p>المصنع بيبص على مدة التخزين وحرارته والتوزيع، وطبيعة الأكل نفسه، ونوع التغليف. والتاريخ بيطول أكتر لما يكون المنتج مصنوع بمكونات بتحافظ عليه، أو متغلف بطريقة بتحافظ على طزاجته.</p>
-<h3>وليه الخدمة بتوصي بعبارة واحدة؟</h3>
-<p>تقديرات وزارة الزراعة الأمريكية بتقول إن 30% من إمدادات الأكل بتضيع على مستوى المحل والمستهلك، وجزء من السبب إن ناس بترمي أكل سليم بسبب لبس في معنى التاريخ. عشان كده الخدمة بتوصي المصانع والمحلات تستخدم «Best if Used By» لأنها بتوضح إن الحكاية جودة.</p>
-<h3>الاستثناء الوحيد</h3>
-<p>حليب الأطفال: قانون إدارة الأغذية والأدوية الأمريكية بيطلب تاريخ «Use-By»، والهدف إن كل عنصر غذائي يبقى بالكمية المكتوبة على العلبة، وإن المنتج يعدي من حلمة الببرونة العادية. ومتشتريش ومتستعملش حليب أطفال بعد التاريخ.</p>
-<h3>آخر حاجة: التاريخ مش بديل عن التعامل الصح</h3>
-<p>مثال من نفس الصفحة: سلطة فراخ باردة لو قعدت فوق 40 فهرنهايت (حوالي 4.4 مئوية) أكتر من ساعتين، أو أكتر من ساعة لو الحرارة 90 فهرنهايت (32.2 مئوية) أو أعلى، ما تتكلش. التعامل الغلط بيعمل خطر أكبر من أي تاريخ على العلبة.</p>
-<p><strong>حسابنا: ٤٠ فهرنهايت − ٣٢ = ٨، و٨ ÷ ١٫٨ = ٤٫٤ درجة مئوية، و٩٠ فهرنهايت تساوي ٣٢٫٢ درجة.</strong></p><p>المصدر: خدمة سلامة الأغذية الأمريكية (USDA FSIS)، صفحة تواريخ المنتجات الغذائية: <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating" rel="noopener nofollow" target="_blank">fsis.usda.gov</a></p>
-<h3>اقرأ كمان</h3><ul><li><a href="serving-size.html">حجم الحصة على ملصق الأكل مش توصية بعدد معين</a></li><li><a href="caffeine-400.html">الكافيين: 400 ملغ في اليوم يعني كام كوباية؟</a></li><li><a href="toothbrush.html">إمتى تغيّر فرشاة الأسنان؟ الرقم اللي بتقوله الجمعية الأمريكية</a></li></ul><p>شوف الفيديوهات على قناة <a href="https://www.youtube.com/channel/UC-IX8wHjWiMW32Fi5Qklj7Q" rel="noopener nofollow" target="_blank">شروحات ببساطة</a> على يوتيوب.</p>
-
-<p>المقال ده يجاوب على سؤال واحد: الفرق بين تاريخ الإنتاج والانتهاء والاستهلاك الأفضل. والكتاب «الرقم اللي بيفرق» فيه الرقم ده مع مصدره، ومعه باقي أرقام يومك، وملحق تحسب بيه بنفسك.</p>
-<p><a href="https://salahstar865.gumroad.com/l/al-raqam?utm_source=sharh-bebasata&utm_medium=post" rel="noopener nofollow" target="_blank">الرقم اللي بيفرق — محمد صلاح · 4.99$</a></p>
-
-<h2>الفرق الرسمي: تاريخ مفتوح وتاريخ مغلق</h2>
-<p>خدمة سلامة الأغذية الأمريكية بتقسّم التواريخ لنوعين. «التاريخ المفتوح» هو تاريخ تقويم بيحطه المصنع أو المحل، وبيقول للمشتري قد إيه المنتج بيفضل في أحسن جودة، وبيساعد المحل يقرر يعرضه لحد إمتى. و«التاريخ المغلق» كود من حروف وأرقام بيحدد تاريخ ووقت الإنتاج، ومش موجه للمستهلك أصلًا.</p>
-<p>والقاعدة اللي بتصدم الناس: ماعدا حليب الأطفال، التواريخ مش إلزامية في اللوائح الفيدرالية الأمريكية. وفي اللحوم والدواجن والبيض اللي تحت إشراف الخدمة، التاريخ اختياري بشرط يكون صادق وغير مضلل، وبيتعرض الشهر واليوم، والمنتجات اللي بتتحفظ على الرف أو المجمدة لازم تعرض السنة كمان.</p><p>اللي بيتابع شروحات ببساطة بيشوف الخطوات كاملة قدامه بدل ما يقراها بس: بنجرّب، وبنغلط، وبنصحّح على الهوا. الاشتراك مجاني، وبيخليك تلاقي الفيديو اللي محتاجه وقت ما تحتاجه.</p>
-<h2>ليه المصنع بيختار تاريخ معين؟</h2>
-<p>التاريخ مش رقم عشوائي، هو نتيجة عوامل: مدة ودرجة حرارة التوزيع والعرض، وخصائص الأكل نفسه، ونوع التغليف. ولذلك نفس المنتج ممكن ياخد تواريخ مختلفة حسب طريقة التعبئة والظروف. وده يفسر ليه التواريخ بتتفاوت بين بلد وبلد ومنتج ومنتج.</p>
-<p>والنتيجة العملية: التاريخ بيديك توقعًا للجودة، مش شهادة سلامة. والخدمة نفسها بتقول إن المنتجات سريعة التلف ممكن جودتها تقل بعد التاريخ، لكنها تفضل آمنة لو اتعاملت معاها صح، والمستهلك لازم يقيّم الجودة قبل الاستخدام.</p>
-
-
-<h2>الحكاية بقت ملفًا حكوميًا</h2>
-<p>اللبس ده مش مشكلة أفراد، هو مشكلة أنظمة. إدارة الغذاء والدواء الأمريكية بتقول إن الفاقد والمهدر من الغذاء في أمريكا بيتقدّر بـ٣٠–٤٠٪ من الإمداد الغذائي. وفي إطار محاولة تقليله، فيه طلب رسمي لجمع تعليقات عامة عن ملصقات تواريخ الأكل، بما فيها استخدام مصطلحات زي «Sell By» و«Use By» و«Best By».</p>
-<p>والهدف المعلن للوكالات الأمريكية إن الفاقد والمهدر يتقلل ٥٠٪ بحلول ٢٠٣٠. يعني لو المصطلح نفسه سبب لبسًا بيخلي الناس ترمي أكلًا سليمًا، فده جزء من المشكلة الرسمية، مش رأي شخصي.</p>
-<h2>جدول: إيه اللي تقراه على العلبة</h2>
-<table>
-<thead><tr><th>العبارة</th><th>معناها</th><th>بعد التاريخ؟</th></tr></thead>
+<h2>المدة الآمنة اللي الحاسبة بتستخدمها</h2>
+<p>الأرقام دي من جدول التخزين البارد في FoodSafety.gov. عمود التلتاجة معناه ٤ درجات مئوية أو أقل، وعمود الفريزر معناه −١٨ أو أقل.</p>
+<div style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">الأكل</th><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">التلتاجة</th><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">الفريزر</th></tr></thead>
 <tbody>
-<tr><td>Best if Used By</td><td>أفضل طعم وجودة</td><td>ممكن يكون آمن، افحص الجودة</td></tr>
-<tr><td>Sell-By</td><td>رسالة للمحل للعرض</td><td>مش تاريخ سلامة</td></tr>
-<tr><td>Use-By</td><td>آخر تاريخ للجودة في أحسن حالتها</td><td>حليب الأطفال استثناء: التزم</td></tr>
-<tr><td>Freeze-By</td><td>إمتى تجمّد للحفاظ على الجودة</td><td>مش تاريخ سلامة</td></tr>
-</tbody></table>
-<h2>إمتى ترمي فعلًا؟</h2>
-<p>فيه حالات ما ينفعش فيها الكلام عن «جودة»: انتفاخ في العلبة، عفن ظاهر، ريحة غريبة، تغيّر لون في اللحوم، أو منتج اتساب خارج التلاجة فترة طويلة. الحالات دي مش عن التاريخ، هي عن حالة المنتج. والتاريخ في الحالة دي مجرد مؤشر مساعد.</p>
-<p>وفيه قاعدة عملية للمنتجات المجمدة: التجميد بيوقف نمو البكتيريا، لكنه مش بيصلّح جودة اتراحت. فلو المنتج كان قرب نهاية صلاحيته قبل التجميد، هيفضل كذلك بعد الفك.</p>
-<h2>حاجة تفيدك في البيت</h2>
-<p>لو عايز تقلل الرمي، اعمل حاجتين: رتّب الرف بحيث اللي تاريخه أقرب يكون قدام، وحط ملاحظة صغيرة على العلبة بتاريخ فتحها. تاريخ الفتح مش مكتوب على العلبة، وهو اللي بيفرق في حاجات كتير بعد ما تتفتح، لأن التغليف المحكم بيتكسر والمنتج بيتعرض للهوا.</p>
-<p>وحساب بسيط يربط الرقمين: الفرق بين 40 و90 فهرنهايت هو 50 فهرنهايت، يعني 50 × 5 ÷ 9 = 27.8 درجة مئوية، وده اللي بيقصّر الوقت الآمن من ساعتين لساعة واحدة.</p>
-<h2>الخلاصة</h2>
-<p>التاريخ على العلبة بيتكلم عن الجودة في الغالب، ومش إلزامي إلا في حالات محددة، ومش بيفتح باب «الأكل مسموم بعد اليوم». اقرا العبارة نفسها، افحص المنتج، واعتمد على التخزين الصح. والرمي بناءً على تاريخ جودة هو أحد أسباب إن ٣٠–٤٠٪ من الأكل بيضيع.</p>
-<p>ولو الموضوع شدك، اقرا <a href="https://sharh-bebasata.blogspot.com/2026/12/blog-post_02.html" rel="noopener nofollow" target="_blank">كيف تعمل بطارية الهاتف؟</a> و<a href="https://sharh-bebasata.blogspot.com/2026/12/pressure-cooker-boiling-point.html" rel="noopener nofollow" target="_blank">البرستو: ليه الأكل بيستوي أسرع؟</a> و<a href="https://sharh-bebasata.blogspot.com/2026/12/blog-post_09.html" rel="noopener nofollow" target="_blank">ليه بتتثاءب لما تشوف حد بيتثاءب؟</a> و<a href="https://sharh-bebasata.blogspot.com/2026/12/blog-post_701.html" rel="noopener nofollow" target="_blank">ليه بنحس إن الوقت بيمشي أسرع كل ما نكبر؟</a>، وكل الشروحات على <a href="https://sharh-bebasata.blogspot.com/" rel="noopener nofollow" target="_blank">صفحة المدونة الرئيسية</a>.</p>
+<tr><td style="border:1px solid #dde3ea;padding:8px">لحوم أو دواجن مطبوخة (بقايا)</td><td style="border:1px solid #dde3ea;padding:8px">٣–٤ أيام</td><td style="border:1px solid #dde3ea;padding:8px">٢–٦ شهور</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">دواجن نيئة</td><td style="border:1px solid #dde3ea;padding:8px">١–٢ يوم</td><td style="border:1px solid #dde3ea;padding:8px">كاملة سنة · قطع ٩ شهور</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">سجق نيء</td><td style="border:1px solid #dde3ea;padding:8px">١–٢ يوم</td><td style="border:1px solid #dde3ea;padding:8px">١–٢ شهر</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">لانشون / لحوم باردة مفتوحة</td><td style="border:1px solid #dde3ea;padding:8px">٣–٥ أيام</td><td style="border:1px solid #dde3ea;padding:8px">١–٢ شهر</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">بيتزا</td><td style="border:1px solid #dde3ea;padding:8px">٣–٤ أيام</td><td style="border:1px solid #dde3ea;padding:8px">١–٢ شهر</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">شوربة أو يخنة</td><td style="border:1px solid #dde3ea;padding:8px">٣–٤ أيام</td><td style="border:1px solid #dde3ea;padding:8px">٢–٣ شهور</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">سلطة (بيض/دجاج/تونة/مكرونة)</td><td style="border:1px solid #dde3ea;padding:8px">٣–٤ أيام</td><td style="border:1px solid #dde3ea;padding:8px">مش بتتجمد كويس</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">بيض نيء في القشرة</td><td style="border:1px solid #dde3ea;padding:8px">٣–٥ أسابيع</td><td style="border:1px solid #dde3ea;padding:8px">متجمدش في القشرة</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">بيض مسلوق</td><td style="border:1px solid #dde3ea;padding:8px">أسبوع</td><td style="border:1px solid #dde3ea;padding:8px">متجمدش</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">معلبات لحوم مفتوحة</td><td style="border:1px solid #dde3ea;padding:8px">٣–٤ أيام</td><td style="border:1px solid #dde3ea;padding:8px">١–٢ شهر</td></tr>
+</tbody>
+</table>
+</div>
 
-<div class="vid" style="position:relative;padding-bottom:56.25%;height:0;margin:20px 0"><iframe src="https://www.youtube-nocookie.com/embed/cct3IBKXpu8?rel=0" title="تاريخ العلبة مش تاريخ انتهاء: إزاي تقرا التواريخ على الأكل صح" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
-<p style="margin:22px 0 0"><strong>سؤال:</strong> آخر علبة في تلاجتك، التاريخ اللي عليها مفتوح ولا مغلق؟</p>
-<p style="margin:26px 0 0;font-size:15px">الأصل على مدونة شروحات ببساطة: <a href="https://sharh-bebasata.blogspot.com/2026/12/food-dating.html" rel="noopener" target="_blank">نفس الموضوع هناك</a></p>
+<h2>إيه اللي الصفحة دي بتعمله والمقال مش بيعمله</h2>
+<p>المقال بيشرح معنى كل عبارة على العلبة والقوانين وراها. الصفحة دي بتاخد بياناتك (نوع الأكل + التخزين + التاريخ) وترجّعلك قرار: التاريخ ده جودة ولا سلامة، والمدة الرسمية الآمنة كام، وإنت فين منها. يعني المقال يقرا، والحاسبة تتستخدم.</p>
+<p>الشرح الكامل للتواريخ والقوانين: <a href="https://sharh-bebasata.blogspot.com/2026/12/food-dating.html" rel="noopener" target="_blank">تاريخ العلبة مش تاريخ انتهاء على مدونة شروحات ببساطة</a>.</p>
+
 <h2>المصادر</h2>
 <ul class="srcs">
-<li>إن فيه نوعين من التواريخ: مفتوح (تاريخ تقويم للجودة) ومغلق (كود إنتاج)، وإن التواريخ مش مطلوبة فيدراليًا باستثناء حليب الأطفال، وإن التواريخ مش مؤشر على السلامة، وإن المنتجات سريعة التلف تفضل آمنة لو اتعاملت معاها صح بعد التاريخ (اتأكد المحتوى يدويًا في ١٣ ديسمبر ٢٠٢٦): خدمة سلامة الأغذية الأمريكية (FSIS)، «Food Product Dating»: <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating" rel="noopener nofollow" target="_blank">fsis.usda.gov</a></li>
-<li>إن الفاقد والمهدر من الغذاء في أمريكا بيتقدّر بـ٣٠–٤٠٪ من الإمداد، وإن فيه طلب رسمي لجمع تعليقات عن ملصقات التواريخ ومصطلحاتها (Sell By وUse By وBest By)، وإن الهدف تقليل الفاقد ٥٠٪ بحلول ٢٠٣٠: إدارة الغذاء والدواء الأمريكية (FDA)، «Food Loss and Waste»: <a href="https://www.fda.gov/food/consumers/food-loss-and-waste" rel="noopener nofollow" target="_blank">fda.gov</a></li>
-<li>إن مدة الصلاحية بتتأثر بالتخزين والتغليف وخصائص المنتج: ويكيبيديا الإنجليزية، «Shelf life»: <a href="https://en.wikipedia.org/wiki/Shelf_life" rel="noopener nofollow" target="_blank">en.wikipedia.org</a></li>
-<li>إن تاريخ الانتهاء بيحدد آخر يوم يكون فيه المنتج في حالته المعلنة: ويكيبيديا الإنجليزية، «Expiration date»: <a href="https://en.wikipedia.org/wiki/Expiration_date" rel="noopener nofollow" target="_blank">en.wikipedia.org</a></li>
-<li>إن الفاقد الغذائي موضوع عالمي مرتبط بالسلوك الشرائي وتفسير الملصقات: ويكيبيديا الإنجليزية، «Food waste»: <a href="https://en.wikipedia.org/wiki/Food_waste" rel="noopener nofollow" target="_blank">en.wikipedia.org</a></li>
-<li>إن حفظ الأغذية بيعتمد على التحكم في الحرارة والرطوبة والتغليف: ويكيبيديا العربية، «حفظ الأطعمة»: <a href="https://ar.wikipedia.org/wiki/%D8%AD%D9%81%D8%B8_%D8%A7%D9%84%D8%A3%D8%B7%D8%B9%D9%85%D8%A9" rel="noopener nofollow" target="_blank">ar.wikipedia.org</a></li>
+<li><a href="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts" rel="noopener" target="_blank">FoodSafety.gov (USDA/FSIS): Cold Food Storage Chart</a></li>
+<li><a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating" rel="noopener" target="_blank">USDA FSIS: Food Product Dating</a></li>
+<li><a href="https://www.fda.gov/food/consumers/food-loss-and-waste" rel="noopener" target="_blank">FDA: Food Loss and Waste</a></li>
+<li><a href="https://refed.org/food-waste/the-problem/" rel="noopener" target="_blank">ReFED: Food Waste Data, Causes &amp; Impacts</a></li>
 </ul>
-<p class="next-in-series" style="margin:26px 0 10px;padding:14px 16px;border:1px solid #d5e0ea;border-radius:12px;background:#f6f9fc">التالي في السلسلة: <a href="salt-sodium.html">الملح والصوديوم</a> · <a href="start-here.html">كل السلسلة</a></p>
+<p>آخر تحقق من المصادر: ٢٦ ديسمبر ٢٠٢٦ — ٤ مصادر اتفتحت.</p>
+
+<script>
+(function(){
+  var DATA = {
+    cooked:  {ar:'لحوم أو دواجن مطبوخة (بقايا)', f:'٣–٤ أيام', z:'٢–٦ شهور', fd:3, fz:120},
+    poultry: {ar:'دواجن نيئة', f:'١–٢ يوم', z:'كاملة سنة · قطع ٩ شهور', fd:1, fz:270},
+    sausage: {ar:'سجق نيء', f:'١–٢ يوم', z:'١–٢ شهر', fd:1, fz:30},
+    deli:    {ar:'لانشون أو لحوم باردة مفتوحة', f:'٣–٥ أيام', z:'١–٢ شهر', fd:3, fz:30},
+    pizza:   {ar:'بيتزا', f:'٣–٤ أيام', z:'١–٢ شهر', fd:3, fz:30},
+    soup:    {ar:'شوربة أو يخنة', f:'٣–٤ أيام', z:'٢–٣ شهور', fd:3, fz:60},
+    salad:   {ar:'سلطة فيها بيض أو دجاج أو تونة', f:'٣–٤ أيام', z:'مش بتتجمد كويس', fd:3, fz:0},
+    eggs:    {ar:'بيض نيء في القشرة', f:'٣–٥ أسابيع', z:'متجمدش في القشرة', fd:21, fz:0},
+    boiled:  {ar:'بيض مسلوق', f:'أسبوع', z:'متجمدش', fd:7, fz:0},
+    canned:  {ar:'معلبات لحوم مفتوحة', f:'٣–٤ أيام', z:'١–٢ شهر', fd:3, fz:30}
+  };
+  var TYPE = {
+    best:   'Best if Used By معناها: أحسن طعم وجودة لحد التاريخ ده. مش تاريخ سلامة.',
+    use:    'Use-By معناها: آخر تاريخ للجودة في أحسن حالتها. مش تاريخ سلامة، إلا على حليب الأطفال.',
+    sell:   'Sell-By رسالة للمحل: لحد إمتى يعرض المنتج. مش تاريخ سلامة لك.',
+    freeze: 'Freeze-By معناها: إمتى تجمّد المنتج عشان تحافظ على جودته.',
+    none:   'مفيش تاريخ على العلبة. القوانين الفيدرالية مش بتطلب تاريخ إلا على حليب الأطفال، فغياب التاريخ طبيعي.'
+  };
+  function days(d){ return Math.round((Date.now() - d.getTime())/86400000); }
+  function render(){
+    var food = DATA[document.getElementById('fd-food').value];
+    var store = document.getElementById('fd-store').value;
+    var type = document.getElementById('fd-type').value;
+    var dv = document.getElementById('fd-date').value;
+    var out = document.getElementById('fd-out');
+    var h = '<div style="padding:14px;border-radius:12px;background:#fff;border:1px solid #cfdbe4">';
+    h += '<p style="margin:0 0 10px"><strong>' + food.ar + '</strong></p>';
+    h += '<p style="margin:0 0 10px">' + TYPE[type] + '</p>';
+    if (dv) {
+      var d = new Date(dv + 'T00:00:00');
+      var n = days(d);
+      var txt = (n > 0) ? ('فاضل على التاريخ ' + n + ' يوم') : (n === 0 ? 'التاريخ هو النهارده' : ('فات على التاريخ ' + Math.abs(n) + ' يوم'));
+      h += '<p style="margin:0 0 10px">' + txt + '.</p>';
+    }
+    if (store === 'fridge') {
+      h += '<p style="margin:0 0 10px"><strong>المدة الآمنة في التلتاجة: ' + food.f + '</strong> — ومحسوبة من يوم الطبخ أو الفتح، مش من التاريخ اللي على العلبة.</p>';
+      h += '<p style="margin:0;color:#8a3b12"><strong>ملاحظة:</strong> التلتاجة لازم تكون ٤°م أو أقل. فوق كده المدة دي مش مضمونة.</p>';
+    } else if (store === 'freezer') {
+      h += '<p style="margin:0 0 10px"><strong>في الفريزر: ' + food.z + '</strong> — والفريزر على −١٨°م أو أقل بيوقف النمو الميكروبي، فاللي بيتأثر هو الجودة مش السلامة.</p>';
+    } else {
+      h += '<p style="margin:0;color:#8a1c1c"><strong>بره التلتاجة:</strong> مفيش مدة آمنة للأكل المطبوخ أو القابل للتلف. الأكل المطبوخ والبايت لازم يتحفظ بسرعة في التلتاجة.</p>';
+    }
+    h += '<p style="margin:10px 0 0;font-size:14px;color:#4a5a63">الحاسبة مش بديل عن مقياس حرارة ولا عن الحواس. ريحة الأكل مش مقياس موثوق للسلامة.</p>';
+    h += '</div>';
+    out.innerHTML = h;
+  }
+  document.getElementById('fd-go').addEventListener('click', render);
+  ['fd-food','fd-store','fd-type'].forEach(function(id){ document.getElementById(id).addEventListener('change', render); });
+})();
+</script>
+
 <footer>
 <p>القناة على يوتيوب: <a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" rel="noopener" data-goatcounter-click="sub-sharh-bebasata-food-dating">اشترك في شروحات ببساطة</a></p>
 
