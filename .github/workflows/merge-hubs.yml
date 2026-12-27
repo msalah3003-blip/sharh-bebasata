@@ -1,0 +1,52 @@
+name: merge the two hubs
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: add a real section that adopts the six articles
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          p = pathlib.Path('index.html')
+          s = p.read_text(encoding='utf-8')
+          if 'id="more-explainers"' in s:
+              print('already merged'); raise SystemExit(0)
+          items = [
+            ('robot-simulation.html', 'ليه الروبوت بيتجرب في الكمبيوتر قبل ما يتبني؟', 'المحاكاة بتكشف خطأ الروبوت قبل ما يتكلف بناؤه.'),
+            ('solid-state-battery.html', 'البطارية الصلبة: إيه اللي بيتغير لما السائل يخرج من الحكاية؟', 'الأمان، والليثيوم المعدني، ومشكلة التلامس بين صلب وصلب.'),
+            ('text-to-game.html', 'إزاي وصف نصي بقى لعبة كاملة بدل صورة؟', 'روبوكس خفّضت تكلفة توليد اللعبة بنحو ٩٠٪، والفرق بين توليد صورة وتوليد لعبة هو منطق اللعب.'),
+            ('why-is-the-sea-salty.html', 'Why is the sea salty?', 'The rock that breaks down, the vents on the sea floor, and the share of ions in the water.'),
+            ('why-is-the-sky-blue.html', 'ليه السما زرقا؟', 'تشتت رايلي وطول الموجة، في سطر واحد.'),
+            ('taa-marbuta-vs-haa.html', 'الفرق بين التاء المربوطة والهاء', 'اختبار الضمير، و١٠ أمثلة، وأخطاء شائعة في الكتابة.'),
+          ]
+          base = 'https://msalah3003-blip.github.io/simple-explainers/'
+          lis = '\n'.join('<li><a href="%s%s">%s</a> — %s</li>' % (base, f, t, d) for f, t, d in items)
+          block = ('<h2 class="sec" id="more-explainers">شروحات تانية من نفس القناة</h2>\n'
+                   '<ul class="vids">\n' + lis + '\n</ul>\n'
+                   '<p><a href="' + base + 'archive.html">كل الشروحات القديمة</a> · '
+                   '<a href="' + base + 'start-here.html">ابدأ من هنا</a></p>\n')
+          marker = '<h2 class="sec">القناة والموقع</h2>'
+          if marker in s:
+              s = s.replace(marker, block + marker, 1)
+          else:
+              i = s.lower().rfind('</body>')
+              s = s[:i] + block + s[i:]
+          p.write_text(s, encoding='utf-8')
+          print('inserted section with', len(items), 'items')
+          PY
+      - name: commit and push with a checked status
+        run: |
+          git config user.name "msalah3003-blip"
+          git config user.email "msalah3003-blip@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to change"; exit 0; fi
+          git commit -m "hub: the surviving hub adopts the six articles the old hub was the only parent of" -m "simple-explainers is going to 301 here, so its articles need a parent that stays." -m "Agent: agent-01MAVAQEGFY027E91946DHW2GY"
+          ok=0
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main || true; if git push origin HEAD:main; then ok=1; break; fi; sleep 6; done
+          if [ "$ok" != 1 ]; then echo "PUSH FAILED after 4 attempts"; exit 1; fi
+          echo "pushed $(git rev-parse HEAD)"
