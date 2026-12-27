@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>حجم الحصة على ملصق الأكل مش توصية بعدد معين | شروحات ببساطة</title>
-<meta name="description" content="العلبة اللي مكتوب عليها 280 سعرة حرارية، الناس بتاخد الرقم ده كأنه وصف للعلبة كلها. وإدارة الغذاء والدواء الأمريكية (FDA) بتقول عكس كده بالظبط: الرقم على…"/>
+<title>حاسبة حجم الحصة: العلبة دي فيها كام حصة؟ · شروحات ببساطة</title>
+<meta name="description" content="حاسبة: الحصص في العلبة × الرقم على الملصق = اللي هتاكله فعلًا، بالسعرات والصوديوم ونسبته من الحد اليومي."/>
 
 <link rel="canonical" href="https://msalah3003-blip.github.io/sharh-bebasata/serving-size.html"/>
 <meta property="og:type" content="article"/>
@@ -51,81 +51,66 @@ footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(
 <body><div class="wrap">
 <header class="top"><p class="brand">شروحات ببساطة</p><p class="tag">سؤال واحد في كل شرح، وكل رقم بمصدره</p></header>
 
-<h1>حجم الحصة على ملصق الأكل مش توصية بعدد معين</h1>
-<p class="lede">العلبة اللي مكتوب عليها 280 سعرة حرارية، الناس بتاخد الرقم ده كأنه وصف للعلبة كلها. وإدارة الغذاء والدواء الأمريكية (FDA) بتقول عكس كده بالظبط: الرقم على حصة واحدة، والعلبة نفسها ممكن تكون فيها أربع حصص.</p>
-<div class="cta-sub" style="margin:20px 0;padding:16px 18px;border:1px solid #113a5e;border-radius:14px;background:#f1f5fa">
-<p style="margin:0 0 12px;font-weight:600">الفيديو الكامل على يوتيوب، والشرح المكتوب تحت في المقال.</p>
-<a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" target="_blank" rel="noopener" style="display:inline-block;padding:11px 20px;background:#113a5e;color:#fff;border-radius:9px;text-decoration:none;font-weight:600" data-goatcounter-click="sub-sharh-bebasata-serving-size">اشترك في شروحات ببساطة</a>
+<h1>حاسبة حجم الحصة: العلبة دي فيها كام حصة؟</h1>
+<p class="lede">الملصق بيحسب السعرات والصوديوم «لكل حصة»، والعلبة ممكن فيها أكتر من حصة. الحاسبة بتاخد الحصص في العلبة والرقم على الملصق، وتطلعلك اللي هتاكله فعلًا لو أكلت العلبة كلها. القاعدة من FDA: حجم الحصة مش توصية، هو مقدار ما الناس بتاكله عادةً.</p>
+
+<div dir="rtl" style="margin:24px 0;padding:18px;border:1px solid #cfdbe4;border-radius:14px;background:#f7fafc">
+  <label for="sv-n" style="display:block;margin:0 0 6px;font-weight:600">عدد الحصص في العلبة</label>
+  <input id="sv-n" type="number" value="2.5" min="0.5" step="0.5" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+  <label for="sv-kcal" style="display:block;margin:0 0 6px;font-weight:600">سعرات لكل حصة</label>
+  <input id="sv-kcal" type="number" value="280" min="0" step="10" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+  <label for="sv-na" style="display:block;margin:0 0 6px;font-weight:600">صوديوم لكل حصة (ملغ) — اختياري</label>
+  <input id="sv-na" type="number" value="850" min="0" step="10" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:16px">
+  <button id="sv-go" type="button" style="width:100%;padding:13px;border:0;border-radius:10px;background:#113a5e;color:#fff;font-size:17px;font-weight:700;cursor:pointer">احسب العلبة كلها</button>
+  <div id="sv-out" aria-live="polite" style="margin-top:16px"></div>
 </div>
 
-<p><img alt="Close-up of a Nutrition Facts panel printed on food packaging. Illustrative." src="https://msalah3003-blip.github.io/oneworld-explained/sharh-bebasata-202612-serving-size.jpg" /></p><p>الصورة: «ملصق Nutrition Facts على عبوة»، B137، CC0. (صورة توضيحية) (<a href="https://commons.wikimedia.org/wiki/File:Nutrition_Facts_label_with_94%25_saturated_fat_per_serving.jpg" rel="noopener nofollow" target="_blank">صفحة الملف</a>).</p><img alt="ملصق حجم الحصة على عبوة طعام" src="https://msalah3003-blip.github.io/sharh-bebasata/12-serving-size.png" />
-<h1>حجم الحصة على ملصق الأكل مش توصية بعدد معين</h1>
+<h2>اللي الملصق بيقوله واللي بتاكله</h2>
+<p>FDA بتحط مثال على صفحتها: لازانيا مجمدة، الحصة كوباية واحدة (٢٢٧ جرام) = ٢٨٠ سعرة و٨٥٠ ملغ صوديوم. والعلبة كلها كوبين = ٥٦٠ سعرة و١٧٠٠ ملغ صوديوم. الرقم على العلبة مش خطأ، هو بس بيتكلم عن حصة مش عن علبة.</p>
 
-<figure><figcaption>فيديو من قناة «شروحات ببساطة»: <a href="https://www.youtube.com/watch?v=yyIpYXeNrKQ" rel="noopener nofollow" target="_blank">حجم الحصة على ملصق الأكل مش توصية بعدد معين</a></figcaption></figure>
+<h2>ثلاث قواعد من FDA</h2>
+<ul>
+<li>حجم الحصة مش توصية بعدد معين، هو المقدار اللي الناس بتاكله عادةً.</li>
+<li>العلبة الواحدة ممكن يكون فيها أكتر من حصة.</li>
+<li>بعض المنتجات عليها عمودين: عمود لكل حصة وعمود للعلبة كلها.</li>
+</ul>
 
-<h3>الحصة مش توصية</h3>
-<p>أول حاجة الصفحة بتوضحها: حجم الحصة هو المقدار اللي الناس بتاكله أو بتشربه عادةً. مش المقدار اللي المفروض تاكله. يعني الرقم على العلبة مش نصيحة تغذية، هو وصف لعادة، وحساب للأرقام اللي جوه العلبة.</p>
-<p><strong>مصدر إضافي:</strong> <a href="https://www.cdc.gov/healthy-weight-growth/healthy-eating/nutrition-label.html" rel="noopener nofollow" target="_blank">CDC — Nutrition Facts Label and Your Health</a>: بيقول إن حجم الحصة بيعبّر عن اللي الناس غالبًا بتاكله أو بتشربه، ومش بالضرورة الحصة اللي المفروض تاكلها، وده مصدر جملة «مش المقدار اللي المفروض تاكله» اللي فوق.</p>
-<p>الحجم بيتكتب بوحدات مفهومة زي الكوباية أو القطعة، ومعاها الوزن بالجرام. وفيه سبب تاني للتوحيد: لما الحجم يبقى موحد، تقدر تقارن منتجين ببعض.</p>
-<h3>كل رقم على الملصق بيتحسب على الحصة</h3>
-<p>السعرات والدهون والصوديوم والسكر والألياف، كلهم بيتقاسوا على حجم الحصة. مش على العلبة. وفي المثال اللي على صفحة الـFDA، حصة اللازانيا المجمدة كوب واحد، وفيه 280 سعرة. لو أكلت كوبين، إنت أكلت حصتين، والسعرات 560، وكل رقم تاني على الملصق بيتضاعف، وكذلك كل نسبة مئوية.</p>
-<p>والفرق مش صغير في الحالة دي: حصتين يعني ضعف كل حاجة مكتوبة.</p>
-<h3>العلبة كلها حساب تاني</h3>
-<p>نفس المثال: العلبة فيها أربع حصص. لو أكلت العلبة كاملة، إنت أكلت 1120 سعرة، مش 280. والرقم ده مش مكتوب على العلبة بخط كبير، هو نتيجة ضرب بسيط إنت اللي بتعمله.</p>
-<p>حسابنا: 280 سعرة × 4 حصص = 1120 سعرة في العلبة كاملة، يعني 4 أضعاف الرقم المكتوب على الملصق.</p>
-
-<p>وفيه رقم تاني بيتكرر على الملصقات وبيتلخبط مع الحصة: 2000 سعرة في اليوم. الصفحة بتقول إنه دليل عام للاسترشاد، واحتياجك إنت ممكن يبقى أعلى أو أقل حسب السن والجنس والطول والوزن ومستوى النشاط. الرقم ده مش حصتك، هو سلم مرجعي بتتحسب عليه النسب المئوية.</p>
-<p><strong>مصدر إضافي:</strong> <a href="https://medlineplus.gov/ency/patientinstructions/000107.htm" rel="noopener nofollow" target="_blank">MedlinePlus (NIH) — How to read food labels</a>: بيقول إن النسبة المئوية اليومية محسوبة على 2000 سعرة في اليوم، وإن أهدافك تختلف لو بتاكل أكتر أو أقل، وده مصدر جملة «2000 سعرة… سلم مرجعي» اللي فوق.</p>
-<h3>النسبة المئوية اليومية %DV</h3>
-<p>العمود ده بيقول لك الحصة الواحدة بتاخد قد إيه من الاحتياج اليومي لنفس العنصر. القاعدة اللي على الصفحة: 5% أو أقل معناها قليل، و20% أو أكثر معناها كثير.</p>
-<p>مثال الصوديوم في نفس الملصق: 37% في الحصة الواحدة. ده منتج عالي الصوديوم. ولو أكلت حصتين، تبقى 74%، يعني قربت من تلات أرباع يوم كامل من الصوديوم من أكلة واحدة.</p>
-<h3>المقارنة بين منتجين</h3>
-<p>لو بتقارن، لازم الحجمين يكونوا نفس الحجم. مقارنة بين كوب وكوبين مش مقارنة، دي خدعة بتبص لنفسك. الصفحة بتنصح كمان باستخدام النسبة المئوية عشان تفرق بين كلمات زي "خفيف" و"قليل" و"مخفض" من غير ما تحفظ تعريفات.</p>
-<h2>الملصق بالعمودين: الحل اللي بيوفّر عليك الضرب</h2>
-<p>بعض العلب بقت بتنزل بملصق فيه عمودين: عمود للحصة الواحدة، وعمود للعلبة كلها. الملصقين بيقولوا نفس الحاجة، لكن العمود التاني بيوفر عليك الحساب لو انت من النوع اللي بياكل العلبة مرة واحدة. ولو العلبة فيها حصة واحدة بس، الملصق بيبقى عمود واحد، وبيلغي كل اللبس.</p>
-<p>والحاجة اللي تستاهل تعرفها إن حجم الحصة نفسه بيتحدّث مع الوقت. الوكالة بتقول إن حجم الحصة لازم يعكس اللي الناس بتاكله فعلًا، فلو عادات الأكل اتغيرت، الحجم بيتغير معاها. يعني الرقم اللي حفظته من علبة قديمة ممكن يبقى مختلف على العلبة الجديدة، وده مش غلط في الملصق، ده تحديث.</p>
-<h2>السعرات مش المقياس الوحيد</h2>
-<p>الملصق فيه عمود تاني أهم من السعرات في حاجات كتير: النسبة المئوية اليومية %DV. وثلاثة عناصر محددة الوكالة بتسميها «عناصر نقلل منها»: الدهون المشبعة، والصوديوم، والسكر المضاف. القاعدة العملية بسيطة: 5% أو أقل = قليل، 20% أو أكثر = كثير.</p>
-<p>والأرقام اللي بيتحسب عليها العمود: الصوديوم حده اليومي 2,300 ملغ = 100%، والسكر المضاف 50 غرام = 100%. يعني أي منتج مكتوب عليه 25% سكر مضاف، الحصة الواحدة فيه بتاخد ربع الحد اليومي كله. وده الرقم اللي بيخلي «علبة صغيرة» مش صغيرة.</p>
-<h2>مثال كامل: علبة لازانيا في يوم واحد</h2>
-<p>خلينا نحسب المثال اللي على صفحة الوكالة بالكامل. الحصة كوب واحد: 280 سعرة، و850 ملغ صوديوم (37%)، و9 غرام دهون (12%)، و4.5 غرام دهون مشبعة (23%).</p>
-<p>لو أكلت العلبة كلها — أربع حصص — الأرقام بتبقى: 1,120 سعرة، و3,400 ملغ صوديوم، يعني 148% من الحد اليومي، و36 غرام دهون، و18 غرام دهون مشبعة يعني 92% من الحد. يعني علبة واحدة عدّت الحد اليومي للصوديوم والدهون المشبعة، وانت لسه بتفكر إنها «أكلة واحدة».</p>
-<p>والحساب ده هو اللي بيفرق بين قراءة الملصق وقراءة السعرات. السعرات لوحدها مش بتقولك حاجة عن الصوديوم، والصوديوم هو اللي بيأثر في ضغط الدم على المدى الطويل. ولو عايز تفاصيل أكتر عن الملح نفسه وتحويل الأرقام، فيه مقال مخصوص: <a href="salt-sodium.html">الملح والصوديوم</a>.</p><p>اللي بيتابع شروحات ببساطة بيشوف الخطوات كاملة قدامه بدل ما يقراها بس: بنجرّب، وبنغلط، وبنصحّح على الهوا. الاشتراك مجاني، وبيخليك تلاقي الفيديو اللي محتاجه وقت ما تحتاجه.</p>
-<h2>إزاي تقارن منتجين صح</h2>
-<p>المقارنة لازم تكون على نفس الحجم. لو منتج مكتوب عليه لكل 100 غرام والتاني لكل حصة، لازم توحّد الوحدة الأول، وإلا انت بتقارن رقمين مش من نفس النوع. والوكالة بتنصح باستخدام %DV بدل الكلمات التسويقية زي «خفيف» و«قليل» و«مخفض»، لأن الكلمة ليها تعريف قانوني مش معنى عام، والرقم هو اللي بيقول الفرق الحقيقي.</p>
-<p>وفيه حاجة كمان بتفرق في المقارنة: عدد الحصص في العلبة. علبتين بنفس السعرات للحصة ممكن يكون في واحدة 2 حصة وفي التانية 6. اللي بتشتريه فعليًا هو العلبة، مش الحصة. ولو بتقارن أسعار، قارن سعر العلبة مقسوم على عدد الحصص (ونفس الفكرة في <a href="caffeine-400.html">الكافيين: 400 ملغ في اليوم يعني كام كوباية؟</a> لما الرقم بيتوزّع على أكتر من كوباية)، وبعدها شوف الأرقام.</p>
-
-
-<h2>نظام تاني بيتقرا بيه الملصق: لكل 100 غرام</h2>
-<p>في بريطانيا الملصق بيتقرا بطريقة مختلفة عن أمريكا، والطريقة دي أنفع لو بتقارن منتجين على الرف. المعلومات بتتكتب لكل 100 غرام أو 100 مل، مش لكل حصة، وده بيخلي المقارنة عادلة من غير أي حساب: منتج فيه 8 غرام دهون لكل 100 غرام أعلى من منتج فيه 3، بغض النظر عن حجم العلبة.</p>
-<p>وفي حدود رقمية واضحة: الدهون عالية لو أكتر من 17.5 غرام لكل 100، وقليلة لو 3 أو أقل. الدهون المشبعة عالية فوق 5 وقليلة عند 1.5 أو أقل. السكر الكلي عالي فوق 22.5 وقليل عند 5 أو أقل. والملح عالي فوق 1.5 غرام لكل 100 (يعني 0.6 غرام صوديوم)، وقليل عند 0.3 أو أقل (0.1 صوديوم).</p>
-<p>وفيه نظام تالت بيلخص كل ده في لون: أحمر = عالي، أصفر = متوسط، أخضر = قليل. والقاعدة العملية إن اللي عليه أخضر أكتر خيار أفضل، واللي عليه أصفر أكتر ينفع معظم الوقت، واللي عليه أحمر ينفع أقل وأقل. ولو الملصق مش فيه ألوان، الحدود الرقمية فوق كفاية.</p>
-<p>والفرق بين النظامين مش تناقض: الأمريكي بيحسب على الحصة عشان تعرف نصيبك من يومك، والبريطاني بيحسب على 100 غرام عشان تقارن منتجين. الاتنين صح، والمهم تعرف انت بتقرا أنهي واحد قبل ما تستنتج حاجة.</p>
-<p>وحاجة أخيرة بتربط بالحساب: العلبة اللي بتشتريها فيها ماية كتير (زي الشوربة أو العصير) بتدفع فيها تمن حاجة بتشربها مش بتاكلها. وده نفس المنطق اللي بنحسب بيه استهلاك البيت في <a href="water-use.html">إزاي تقلل مياه البيت؟</a> — الرقم في الآخر هو حاصل ضرب كام مرة في كام وحدة.</p>
-<h2>التاريخ والملصق حاجتين مختلفتين</h2>
-<p>الملصق بيتكلم عن المحتوى، والتاريخ بيتكلم عن الصلاحية، والاتنين بيتقروا مع بعض. لو العلبة قربت تنتهي، الملصق لسه صحيح، لكن قرارك إنك تاكلها النهاردة بدل بكرة بيتحكم فيه التاريخ مش السعرات. والفرق بين أنواع التواريخ على العلبة مش واضح لكثيرين، وده موضوع <a href="food-dating.html">تاريخ العلبة مش تاريخ انتهاء</a>.</p>
-<h3>الخلاصة</h3>
-<p>قبل ما تقرا السعرات، بص على عدد الحصص في العلبة، وبعدين على حجم الحصة. الرقم اللي على الملصق بيتكلم عن حصة، وإنت اللي بتقرر تاكل كام حصة.</p>
-<h3>اقرأ كمان</h3><ul><li><a href="caffeine-400.html">الكافيين: 400 ملغ في اليوم يعني كام كوباية؟</a></li><li><a href="food-dating.html">تاريخ العلبة مش تاريخ انتهاء: إزاي تقرا التواريخ على الأكل صح</a></li><li><a href="toothbrush.html">إمتى تغيّر فرشاة الأسنان؟ الرقم اللي بتقوله الجمعية الأمريكية</a></li></ul><p>شوف الفيديوهات على قناة <a href="https://www.youtube.com/channel/UC-IX8wHjWiMW32Fi5Qklj7Q" rel="noopener nofollow" target="_blank">شروحات ببساطة</a> على يوتيوب.</p>
-
-<p>المقال ده يجاوب على سؤال واحد: ليه حجم الحصة على العلبة مش توصية، وإزاي تقراها صح. والكتاب «الرقم اللي بيفرق» فيه الرقم ده مع مصدره، ومعه باقي أرقام يومك، وملحق تحسب بيه بنفسك.</p>
-<p><a href="https://salahstar865.gumroad.com/l/al-raqam?utm_source=sharh-bebasata&utm_medium=post" rel="noopener nofollow" target="_blank">الرقم اللي بيفرق — محمد صلاح · 4.99$</a></p>
-
-
-
-<div class="vid" style="position:relative;padding-bottom:56.25%;height:0;margin:20px 0"><iframe src="https://www.youtube-nocookie.com/embed/yyIpYXeNrKQ?rel=0" title="حجم الحصة على ملصق الأكل مش توصية بعدد معين" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
-<p style="margin:22px 0 0"><strong>سؤال:</strong> آخر علبة قريت عليها حجم الحصة، كانت كام سيرفنج؟</p>
-<p style="margin:26px 0 0;font-size:15px">الأصل على مدونة شروحات ببساطة: <a href="https://sharh-bebasata.blogspot.com/2026/12/serving-size.html" rel="noopener" target="_blank">نفس الموضوع هناك</a></p>
 <h2>المصادر</h2>
 <ul class="srcs">
-<li>إدارة الغذاء والدواء الأمريكية، كيف تفهم وتستخدم ملصق الحقائق الغذائية: <a href="https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label" rel="noopener nofollow" target="_blank">https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label</a></li>
-<li>حدود «عالي/قليل» لكل 100 غرام (دهون 17.5، مشبعة 5، سكر 22.5، ملح 1.5) ونظام الأحمر والأصفر والأخضر: NHS، «Food labels»: <a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-read-food-labels/" rel="noopener nofollow" target="_blank">nhs.uk</a></li>
-<li>الصوديوم وضغط الدم والحد اليومي الموصى به: American Heart Association، «Get the Scoop on Sodium and Salt»: <a href="https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sodium/sodium-and-salt" rel="noopener nofollow" target="_blank">heart.org</a></li>
-<li>حجم الحصة مش توصية، والعمودين (dual-column)، والحصة لكل علبة: FDA، «Serving Size on the Nutrition Facts Label»: fda.gov</li>
-<li>الحد اليومي للسكر المضاف 50 غرام = 100%: FDA، «Added Sugars on the Nutrition Facts Label»: fda.gov</li>
-<li>قاعدة 5% و20% للـ%DV، والحد اليومي للصوديوم 2,300 ملغ، ومثال اللازانيا الكامل: FDA، «How to Understand and Use the Nutrition Facts Label»: fda.gov</li>
+<li><a href="https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label" rel="noopener" target="_blank">FDA: Serving Size on the Nutrition Facts Label</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Serving_size" rel="noopener" target="_blank">Wikipedia: Serving size</a></li>
+<li><a href="https://www.fda.gov/food/nutrition-education-resources-materials/sodium-your-diet" rel="noopener" target="_blank">FDA: Sodium in Your Diet</a></li>
 </ul>
-<p class="next-in-series" style="margin:26px 0 10px;padding:14px 16px;border:1px solid #d5e0ea;border-radius:12px;background:#f6f9fc">شوف كمان <a href="start-here.html">سلسلة ابدأ من هنا: ٨ أرقام بتحكم يومك</a></p>
+<p>آخر تحقق من المصادر: ٢٦ ديسمبر ٢٠٢٦ — ٣ مصادر اتفتحت.</p>
+<p>الشرح الكامل لحجم الحصة وقراءة الملصق: <a href="https://sharh-bebasata.blogspot.com/2026/12/serving-size.html" rel="noopener" target="_blank">المقال على مدونة شروحات ببساطة</a>.</p>
+
+<script>
+(function(){
+  function render(){
+    var n = parseFloat(document.getElementById('sv-n').value);
+    var k = parseFloat(document.getElementById('sv-kcal').value);
+    var na = parseFloat(document.getElementById('sv-na').value);
+    var out = document.getElementById('sv-out');
+    if (isNaN(n) || n <= 0 || isNaN(k) || k < 0) { out.innerHTML = '<p style="color:#8a1c1c;margin:0">اكتب أرقام صحيحة.</p>'; return; }
+    var kcal = n*k;
+    var naT = isNaN(na) ? null : n*na;
+    var color = kcal > 700 ? '#b35c00' : '#2e7d32';
+    var h = '<div style="padding:14px;border-radius:12px;background:#fff;border:1px solid #cfdbe4">'
+      + '<p style="margin:0 0 8px;font-size:20px;font-weight:700">العلبة كلها: ' + kcal.toFixed(0) + ' سعرة</p>';
+    if (naT !== null) {
+      h += '<p style="margin:0 0 8px">وصوديوم: <strong>' + naT.toFixed(0) + ' ملغ</strong> = ' + (naT/2300*100).toFixed(0) + '٪ من الحد اليومي (٢٬٣٠٠ ملغ).</p>';
+    }
+    h += '<p style="margin:0 0 8px">يعني ' + n + ' حصة × ' + k + ' سعرة.</p>'
+      + '<p style="margin:0 0 8px"><strong style="color:' + color + '">' + (kcal > 700 ? 'ده وجبة كبيرة لوحدها — احسبها ضمن يومك.' : 'ده في نطاق وجبة عادية.') + '</strong></p>'
+      + '<p style="margin:0;font-size:14px;color:#4a5a63">الملصق بيحسب لكل حصة. لو أكلت نص العلبة، خد نص الأرقام.</p>'
+      + '</div>';
+    out.innerHTML = h;
+  }
+  document.getElementById('sv-go').addEventListener('click', render);
+  ['sv-n','sv-kcal','sv-na'].forEach(function(id){ document.getElementById(id).addEventListener('input', render); });
+  render();
+})();
+</script>
 <footer>
 <p>القناة على يوتيوب: <a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" rel="noopener" data-goatcounter-click="sub-sharh-bebasata-serving-size">اشترك في شروحات ببساطة</a></p>
 
