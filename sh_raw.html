@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟ · شروحات ببساطة</title>
+<meta name="description" content="حاسبة مؤشر الحرارة بمعادلة NWS: اكتب الحرارة والرطوبة واعرف الإحساس الفعلي ومستوى الخطر، بمصادر من NWS/NCEP."/>
+
+<link rel="canonical" href="https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟ · شروحات ببساطة"/>
+<meta property="og:description" content="حاسبة مؤشر الحرارة بمعادلة NWS: اكتب الحرارة والرطوبة واعرف الإحساس الفعلي ومستوى الخطر، بمصادر من NWS/NCEP."/>
+<meta property="og:url" content="https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html"/>
+<meta property="og:locale" content="ar_EG"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121","description":"إزاي الرطوبة بتخليك تحس بحرارة أعلى من الترمومتر، وفين المؤشر بيغلط، والأرقام في مصر.","inLanguage":"ar","url":"https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html"},"author":{"@type":"Person","name":"محمد صلاح","url":"https://msalah3003-blip.github.io/portfolio/"},"publisher":{"@type":"Organization","name":"شروحات ببساطة","url":"https://msalah3003-blip.github.io/sharh-bebasata/"},"datePublished":"2026-12-26","dateModified":"2026-12-26","videoEmbedUrl":["https://www.youtube.com/embed/I2vo6TGbc9Y"]}</script>
+<style>
+:root{--bg:#f8f5ee;--ink:#1b1b1b;--mut:#6b6b6b;--line:#e2dccd;--acc:#0f6b4f}
+@media(prefers-color-scheme:dark){:root{--bg:#14140f;--ink:#f2efe6;--mut:#a9a49a;--line:#2e2c25;--acc:#5fd0a4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Segoe UI",Tahoma,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+header.top{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:26px}
+.brand{font-size:26px;font-weight:800;margin:0 0 6px}
+.tag{color:var(--mut);margin:0;font-size:15px}
+h1{font-size:30px;line-height:1.4;margin:22px 0 10px}
+.lede{font-size:18px;margin:0 0 26px}
+h2{font-size:22px;margin:34px 0 12px;border-top:1px solid var(--line);padding-top:22px}
+p{margin:0 0 16px}
+.num{background:rgba(15,107,79,.10);padding:2px 6px;border-radius:6px;font-weight:700}
+figure{margin:24px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid{position:relative;width:100%;padding-top:56.25%}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+figcaption{background:var(--bg);color:var(--mut);font-size:15px;padding:10px 14px;border-top:1px solid var(--line)}
+a{color:var(--acc);text-underline-offset:3px}
+ul.srcs{padding-inline-start:20px;font-size:15px}
+footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+.ch{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;margin:30px 0 10px}
+.ch p{margin:0 0 6px}
+</style>
+<style>.more{padding-inline-start:20px;font-size:15px}.more li{margin:6px 0}</style>
+<meta property="og:image" content="https://msalah3003-blip.github.io/sharh-bebasata/assets/og/heat-index.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟ · شروحات ببساطة"/>
+<meta name="twitter:description" content="حاسبة مؤشر الحرارة بمعادلة NWS: اكتب الحرارة والرطوبة واعرف الإحساس الفعلي ومستوى الخطر، بمصادر من NWS/NCEP."/>
+<meta name="twitter:image" content="https://msalah3003-blip.github.io/sharh-bebasata/assets/og/heat-index.png"/>
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="ar" href="https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html">
+<link rel="alternate" hreflang="en" href="https://msalah3003-blip.github.io/sharh-bebasata/en/heat-index.html">
+<link rel="alternate" hreflang="x-default" href="https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html">
+</head>
+<body><div class="wrap">
+<header class="top"><p class="brand">شروحات ببساطة</p><p class="tag">سؤال واحد في كل شرح، وكل رقم بمصدره</p></header>
+
+<h1>حاسبة مؤشر الحرارة: إنت حاسس بكام فعلًا؟</h1>
+<p class="lede">اكتب حرارة الجو والرطوبة النسبية، والحاسبة تطلعلك مؤشر الحرارة (الإحساس الفعلي) بمعادلة هيئة الأرصاد الأمريكية نفسها، وتقولك مستوى الخطر. الأرقام من صفحة معادلة مؤشر الحرارة عند المركز الوطني للتنبؤ الجوي (NWS/NCEP)، ومستويات الخطر من خريطة مؤشر الحرارة الرسمية عند NWS.</p>
+<div class="xlink" style="margin:18px 0;padding:14px 16px;border-right:4px solid #0B2B31;background:#F5F2E9;border-radius:10px;font-size:17px;line-height:1.7">النسخة المحدّثة والمفصّلة بالدرجات المئوية على <a href="https://msalah3003-blip.github.io/simple-science/heat-index.html" style="color:#0B2B31;font-weight:700">علوم بسيطة: ليه ٣٦ درجة بتحس بـ٤٩؟</a></div>
+
+
+<div dir="rtl" style="margin:24px 0;padding:18px;border:1px solid #cfdbe4;border-radius:14px;background:#f7fafc">
+  <label for="hi-t" style="display:block;margin:0 0 6px;font-weight:600">حرارة الجو (مئوية)</label>
+  <input id="hi-t" type="number" value="35" step="0.5" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:14px">
+  <label for="hi-rh" style="display:block;margin:0 0 6px;font-weight:600">الرطوبة النسبية (%)</label>
+  <input id="hi-rh" type="number" value="65" step="1" min="0" max="100" style="width:100%;padding:10px;border:1px solid #b9c9d4;border-radius:9px;font-size:16px;margin-bottom:16px">
+  <button id="hi-go" type="button" style="width:100%;padding:13px;border:0;border-radius:10px;background:#113a5e;color:#fff;font-size:17px;font-weight:700;cursor:pointer">احسب</button>
+  <div id="hi-out" aria-live="polite" style="margin-top:16px"></div>
+</div>
+
+<h2>المعادلة اللي الحاسبة بتستخدمها</h2>
+<p>المعادلة هي انحدار روثفوس (Rothfusz)، منشور في ملحق تقني لهيئة الأرصاد الأمريكية سنة ١٩٩٠، ومكتوبة على صفحة المركز الوطني للتنبؤ الجوي. الحاسبة بتحوّل الحرارة من مئوية لفهرنهايت، وبتطبّق المعادلة، وبترجع الرقم بـ°م و°ف.</p>
+<p>وفي ملاحظة مهمة على نفس الصفحة الرسمية: النتيجة ممكن تبقى بلا معنى خارج نطاق الحرارة والرطوبة اللي بتغطيه الخريطة. عشان كده الحاسبة بتحذّر لو الرقم بعيد عن النطاق.</p>
+
+<h2>مستويات الخطر (من خريطة NWS)</h2>
+<table style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">مؤشر الحرارة</th><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">المستوى</th><th style="border:1px solid #dde3ea;padding:8px;background:#f2f6fa;text-align:right">معناه</th></tr></thead>
+<tbody>
+<tr><td style="border:1px solid #dde3ea;padding:8px">أقل من ٢٧°م (٨٠°ف)</td><td style="border:1px solid #dde3ea;padding:8px">مفيش تحذير</td><td style="border:1px solid #dde3ea;padding:8px">الإحساس قريب من الحرارة الفعلية</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٢٦٫٧–٣٢٫٢°م</td><td style="border:1px solid #dde3ea;padding:8px">Caution · حذر</td><td style="border:1px solid #dde3ea;padding:8px">تعب مع التعرض الطويل أو المجهود</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٣٢٫٢–٣٩٫٤°م</td><td style="border:1px solid #dde3ea;padding:8px">Extreme Caution · حذر شديد</td><td style="border:1px solid #dde3ea;padding:8px">احتمال إجهاد حراري مع المجهود</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٣٩٫٤–٥١٫٧°م</td><td style="border:1px solid #dde3ea;padding:8px">Danger · خطر</td><td style="border:1px solid #dde3ea;padding:8px">إجهاد حراري محتمل، وضربة شمس ممكنة مع التعرض المستمر</td></tr>
+<tr><td style="border:1px solid #dde3ea;padding:8px">٥١٫٧°م وأكتر</td><td style="border:1px solid #dde3ea;padding:8px">Extreme Danger · خطر شديد</td><td style="border:1px solid #dde3ea;padding:8px">ضربة شمس محتملة</td></tr>
+</tbody>
+</table>
+
+<h2>إيه اللي بيحصل في الجسم</h2>
+<p>هيئة الأرصاد الأمريكية بتشرح إن الجسم بيبرد نفسه بالعرق، ولما الرطوبة تبقى عالية العرق مش بيتبخر، فالتبريد بيوقف. وده اللي يخلّي حرارة ٣٥ مع رطوبة ٦٥ أصعب من حرارة ٤٠ مع هوا جاف. وأعراض الإجهاد الحراري وضربة الشمس على صفحة NWS عن أمراض الحرارة: تشنجات، ثم إجهاد (دوخة، عرق غزير، غثيان)، ثم ضربة شمس (جسم ساخن، ارتباك).</p>
+
+<div class="vid" style="position:relative;padding-bottom:56.25%;height:0;margin:20px 0"><iframe src="https://www.youtube-nocookie.com/embed/I2vo6TGbc9Y?rel=0" title="مؤشر الحرارة: الحرارة 96 والرطوبة 65 معناها إنك حاسس بـ121" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
+<figure style="margin:22px 0;padding:16px;border:1px solid #e6e0d2;border-radius:12px;background:#fbf9f4"><svg viewBox="0 0 760 408" width="100%" role="img" aria-labelledby="heat-indexT heat-indexD" style="max-width:100%;display:block;font-family:system-ui,sans-serif"><title id="heat-indexT">خمسة مستويات لمؤشر الحرارة وأعراض كل مستوى</title><desc id="heat-indexD">خمسة أشرطة ملونة من الأفتح للأغمق: أقل من ٢٧ درجة مفيش تحذير، ٢٦٫٧–٣٢٫٢ حذر، ٣٢٫٢–٣٩٫٤ حذر شديد، ٣٩٫٤–٥١٫٧ خطر، ٥١٫٧ وأكتر خطر شديد.</desc><rect width="760" height="408" fill="#ffffff"/><text x="700" y="34" font-size="16" fill="#22333d" text-anchor="start" font-weight="700">مستويات مؤشر الحرارة وإجراء كل مستوى</text><rect x="40" y="52" width="680" height="62" rx="8" fill="#e8f1ea"/><text x="700" y="78" font-size="15" fill="#22333d" text-anchor="start" font-weight="700">مفيش تحذير</text><text x="700" y="98" font-size="12" fill="#5c7a6e" text-anchor="start" font-weight="400">الإحساس قريب من الحرارة الفعلية</text><text x="56" y="88" font-size="13.5" fill="#22333d" text-anchor="end" font-weight="700">أقل من ٢٧°م (٨٠°ف)</text><rect x="40" y="122" width="680" height="62" rx="8" fill="#fdf3d3"/><text x="700" y="148" font-size="15" fill="#22333d" text-anchor="start" font-weight="700">حذر · Caution</text><text x="700" y="168" font-size="12" fill="#5c7a6e" text-anchor="start" font-weight="400">تعب مع التعرض الطويل أو المجهود</text><text x="56" y="158" font-size="13.5" fill="#22333d" text-anchor="end" font-weight="700">⁦٢٦٫٧–٣٢٫٢⁩°م</text><rect x="40" y="192" width="680" height="62" rx="8" fill="#fbe3b0"/><text x="700" y="218" font-size="15" fill="#22333d" text-anchor="start" font-weight="700">حذر شديد · Extreme Caution</text><text x="700" y="238" font-size="12" fill="#5c7a6e" text-anchor="start" font-weight="400">احتمال إجهاد حراري مع المجهود</text><text x="56" y="228" font-size="13.5" fill="#22333d" text-anchor="end" font-weight="700">⁦٣٢٫٢–٣٩٫٤⁩°م</text><rect x="40" y="262" width="680" height="62" rx="8" fill="#f3c2ad"/><text x="700" y="288" font-size="15" fill="#22333d" text-anchor="start" font-weight="700">خطر · Danger</text><text x="700" y="308" font-size="12" fill="#5c7a6e" text-anchor="start" font-weight="400">إجهاد حراري محتمل، وضربة شمس ممكنة مع التعرض المستمر</text><text x="56" y="298" font-size="13.5" fill="#22333d" text-anchor="end" font-weight="700">⁦٣٩٫٤–٥١٫٧⁩°م</text><rect x="40" y="332" width="680" height="62" rx="8" fill="#e6a49c"/><text x="700" y="358" font-size="15" fill="#22333d" text-anchor="start" font-weight="700">خطر شديد · Extreme Danger</text><text x="700" y="378" font-size="12" fill="#5c7a6e" text-anchor="start" font-weight="400">ضربة شمس محتملة</text><text x="56" y="368" font-size="13.5" fill="#22333d" text-anchor="end" font-weight="700">٥١٫٧°م وأكتر</text></svg><figcaption style="margin-top:12px;font-size:.9em;color:#5c5c5c">الحدود والنطاقات من جدول مؤشر الحرارة فوق (NWS). اللون بيغمق مع ارتفاع الخطر، وكل شريط فيه المدى ومعناه.</figcaption></figure>
+<h2>المصادر</h2>
+<ul class="srcs">
+<li><a href="https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml" rel="noopener" target="_blank">NWS/NCEP: The Heat Index Equation (Rothfusz 1990)</a></li>
+<li><a href="https://www.weather.gov/safety/heat-index" rel="noopener" target="_blank">NWS: Heat Forecast Tools (خريطة مؤشر الحرارة)</a></li>
+<li><a href="https://www.weather.gov/safety/heat-illness" rel="noopener" target="_blank">NWS: Heat Cramps, Exhaustion, Stroke</a></li>
+</ul>
+<p>آخر تحقق من المصادر: ٢٦ ديسمبر ٢٠٢٦ — ٣ مصادر اتفتحت.</p>
+<p>الشرح الكامل لمؤشر الحرارة والقواعد اللي وراه: <a href="https://sharh-bebasata.blogspot.com/2026/12/heat-index.html" rel="noopener" target="_blank">المقال على مدونة شروحات ببساطة</a>.</p>
+
+<script>
+(function(){
+  function hiF(T, RH){
+    return -42.379 + 2.04901523*T + 10.14333127*RH - 0.22475541*T*RH
+      - 0.00683783*T*T - 0.05481717*RH*RH + 0.00122874*T*T*RH
+      + 0.00085282*T*RH*RH - 0.00000199*T*T*RH*RH;
+  }
+  function calc(){
+    var tc = parseFloat(document.getElementById('hi-t').value);
+    var rh = parseFloat(document.getElementById('hi-rh').value);
+    var out = document.getElementById('hi-out');
+    if (isNaN(tc) || isNaN(rh) || rh < 0 || rh > 100) { out.innerHTML = '<p style="color:#8a1c1c;margin:0">اكتب حرارة ورطوبة صحيحة (٠–١٠٠٪).</p>'; return; }
+    var tf = tc * 9/5 + 32;
+    var f = hiF(tf, rh);
+    var c = (f - 32) * 5/9;
+    var level, color, note;
+    if (f < 80) { level = 'مفيش تحذير'; color = '#2e7d32'; note = 'الإحساس قريب من الحرارة الفعلية.'; }
+    else if (f < 90) { level = 'Caution · حذر'; color = '#9a7d00'; note = 'تعب ممكن مع التعرض الطويل أو المجهود.'; }
+    else if (f < 103) { level = 'Extreme Caution · حذر شديد'; color = '#b35c00'; note = 'احتمال إجهاد حراري مع المجهود.'; }
+    else if (f < 125) { level = 'Danger · خطر'; color = '#b3261e'; note = 'إجهاد حراري محتمل، وضربة شمس ممكنة مع التعرض المستمر.'; }
+    else { level = 'Extreme Danger · خطر شديد'; color = '#7f0000'; note = 'ضربة شمس محتملة.'; }
+    var warn = (tc < 26.7 || tc > 43.3 || rh < 13) ? '<p style="margin:10px 0 0;color:#8a3b12">النطاق ده بره نطاق الخريطة الرسمية، فالرقم تقريبي وممكن يبقى بلا معنى.</p>' : '';
+    out.innerHTML = '<div style="padding:14px;border-radius:12px;background:#fff;border:1px solid #cfdbe4">'
+      + '<p style="margin:0 0 8px;font-size:20px;font-weight:700">مؤشر الحرارة: ' + c.toFixed(1) + '°م</p>'
+      + '<p style="margin:0 0 8px">بالفهرنهايت: ' + f.toFixed(1) + '°ف · الحرارة اللي كتبتها: ' + tc + '°م · الرطوبة: ' + rh + '٪</p>'
+      + '<p style="margin:0 0 8px"><strong style="color:' + color + '">' + level + '</strong> — ' + note + '</p>'
+      + warn + '</div>';
+  }
+  document.getElementById('hi-go').addEventListener('click', calc);
+  calc();
+})();
+</script>
+<footer>
+<p>القناة على يوتيوب: <a href="https://msalah3003-blip.github.io/go/sub/sharhbebasata/" rel="noopener" data-goatcounter-click="sub-sharh-bebasata-heat-index">اشترك في شروحات ببساطة</a></p>
+
+<p>آخر تحقق من المصادر: ٢٦ ديسمبر ٢٠٢٦.</p>
+<p>كل رقم في الصفحة دي مكتوب جنبه مصدره. مفيش رقم مضاف من عندنا.</p>
+<p>الصفحة دي جزء من <a href="./">شروحات ببساطة</a>.</p>
+<div class="share-row" style="margin:20px 0 6px;padding-top:14px;border-top:1px solid #e2dccd;font-size:15px;line-height:2"><span style="color:#6b6b6b">شارك المقال:</span> <a href="https://wa.me/?text=%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%85%D8%A4%D8%B4%D8%B1%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9%3A%20%D8%A5%D9%86%D8%AA%20%D8%AD%D8%A7%D8%B3%D8%B3%20%D8%A8%D9%83%D8%A7%D9%85%20%D9%81%D8%B9%D9%84%D9%8B%D8%A7%D8%9F%20" target="_blank" rel="noopener" style="margin:0 10px">واتساب</a><a href="https://t.me/share/url?url=https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html&amp;text=%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%85%D8%A4%D8%B4%D8%B1%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9%3A%20%D8%A5%D9%86%D8%AA%20%D8%AD%D8%A7%D8%B3%D8%B3%20%D8%A8%D9%83%D8%A7%D9%85%20%D9%81%D8%B9%D9%84%D9%8B%D8%A7%D8%9F" target="_blank" rel="noopener" style="margin:0 10px">تليجرام</a><a href="https://www.facebook.com/sharer/sharer.php?u=https://msalah3003-blip.github.io/sharh-bebasata/heat-index.html" target="_blank" rel="noopener" style="margin:0 10px">فيسبوك</a></div>
+<div class="xlink-sites" dir="rtl" style="max-width:760px;margin:30px auto 10px;padding:14px 16px;border:1px solid #dbe4e8;border-radius:12px;background:#f7faf9"><p style="margin:0 0 8px;font-weight:700">أحدث حاجة على مواقعنا التانية</p><ul style="margin:0;padding-inline-start:20px;line-height:2"><li><a href="https://msalah3003-blip.github.io/simple-science/brain-cleans-while-you-sleep.html">المخ بينضف نفسه وإنت نايم؟</a> <span style="color:#6b6b6b">· علوم بسيطة</span></li><li><a href="https://msalah3003-blip.github.io/simple-science/why-yawning-is-contagious.html">ليه التثاؤب معدي؟</a> <span style="color:#6b6b6b">· علوم بسيطة</span></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html">كيف يعمل الإنترنت؟</a> <span style="color:#6b6b6b">· عالم واحد</span></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/how-the-heart-works.html">كيف يعمل القلب؟</a> <span style="color:#6b6b6b">· عالم واحد</span></li></ul></div>
+</footer>
+</div>
+
+</body></html>
